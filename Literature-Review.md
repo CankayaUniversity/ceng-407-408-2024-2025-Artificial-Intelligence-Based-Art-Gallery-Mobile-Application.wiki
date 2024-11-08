@@ -131,30 +131,17 @@ In the second part of our applications analysis, we have examined many of the ex
 As a part of our research, we have examined various up-to-date text-to-image models, including FLUX.1, Ideogram 2.0, Imagen 3, DALL-E 3, Midjourney, StyleGAN3, and Stable Diffusion, to decide which model fits our needs the best, to be used on our application. We have extracted some valuable insights that could help us to make our decision, some of the most important ones in a compact form could be observed from the Figure 4, and the detailed comparisons are listed below:
 </p>
 
-<p align="justify">
-- Most of the models (except the hidden architecture ones, and StyleGAN3) are mainly based on the Stable Diffusion model.
-</p>
-<p align="justify">
-- Midjourney works through its Discord server and it could create high-quality images from the provided prompts, but unfortunately it does not provide any free alternative or provides an API.
-</p>
-<p align="justify">
-- DALL-E 3 has very limited free usage, but it could generate great images throughout most categories but it does not produce quality results when it comes to portrait/landscape generation sometimes [12].
-</p>
-<p align="justify">
-- Imagen 3 is a powerful model that could generate various realistic images according to the given prompts and could be run from Google's Gemini application without needing powerful local GPUs or an external cloud system, but because it is relatively new, we do not have extensive/detailed tutorials or documentation on how to integrate it with our application.
-</p>
-<p align="justify">
-- FLUX.1 is one of the newest models, produces fascinating outputs, and is open source, but it is comparably computationally expensive and generates the images in a longer period as, for the optimal usage, it requires one or more powerful graphics cards with at least 8 GBs of VRAM (for FLUX.1 [schnell]) [13].
-</p>
-<p align="justify">
-- Ideogram 2.0 is also a great model, which is capable of generating realistic images, but its free option is limited (only up to 40 images per day) [14].
-</p>
-<p align="justify">
-- StyleGAN3, differently from most of the other models, is based on a GAN. It has advantages like being open-source, and having an API ready to use, but it is computationally expensive as it is stated on their respective GitHub page, it requires 1-8 high-end NVIDIA GPUs with at least 12 GBs of VRAM [15].
-</p>
-<p align="justify">
-- Stable Diffusion, based on the Latent Diffusion Model (an improved version of a Diffusion Model), has lots of advantages, as when compared to the other models, it is one of the fastest, and one of the most computationally affordable one out of the models that are listed here. In addition, its source code is accessible and therefore open to possible modifications, has an API, and because of being present on a lot of applications and there have been some time since its first release, it has numerous tutorials, which improves its integrability drastically.
-</p>
+<ul>
+  <li align="justify">Most of the models (except the hidden architecture ones, and StyleGAN3) are mainly based on the Stable Diffusion model.</li>
+  <li align="justify">Midjourney works through its Discord server and it could create high-quality images from the provided prompts, but unfortunately it does not provide any free alternative or provides an API.</li>
+  <li align="justify">DALL-E 3 has very limited free usage, but it could generate great images throughout most categories but it does not produce quality results when it comes to portrait/landscape generation sometimes [12].</li>
+  <li align="justify">Imagen 3 is a powerful model that could generate various realistic images according to the given prompts and could be run from Google's Gemini application without needing powerful local GPUs or an external cloud system, but because it is relatively new, we do not have extensive/detailed tutorials or documentation on how to integrate it with our application.</li>
+  <li align="justify">FLUX.1 is one of the newest models, produces fascinating outputs, and is open source, but it is comparably computationally expensive and generates the images in a longer period as, for the optimal usage, it requires one or more powerful graphics cards with at least 8 GBs of VRAM (for FLUX.1 [schnell]) [13].</li>
+  <li align="justify">Ideogram 2.0 is also a great model, which is capable of generating realistic images, but its free option is limited (only up to 40 images per day) [14].</li>
+  <li align="justify">StyleGAN3, differently from most of the other models, is based on a GAN. It has advantages like being open-source, and having an API ready to use, but it is computationally expensive as it is stated on their respective GitHub page, it requires 1-8 high-end NVIDIA GPUs with at least 12 GBs of VRAM [15].</li>
+  <li align="justify">Stable Diffusion, based on the Latent Diffusion Model (an improved version of a Diffusion Model), has lots of advantages, as when compared to the other models, it is one of the fastest, and one of the most computationally affordable one out of the models that are listed here. In addition, its source code is accessible and therefore open to possible modifications, has an API, and because of being present on a lot of applications and there have been some time since its first release, it has numerous tutorials, which improves its integrability drastically.</li>
+</ul>
+
 
 
 
@@ -197,24 +184,15 @@ Training diffusion models and generating images based on users’ prompts could 
 In this section, we have added the things that could differentiate our potential application from the other existing applications. In addition, we have also included the models, programming tools, APIs etc. that we could use while developing our application.
 </p>
 
-<p align="justify">
-- In addition to creating an image as a result of the entered prompt, it would also be possible to create a story about the image.
-</p>
-<p align="justify">
-- Detailed social media features that enable interaction between users, such as adding friends, following, likes, comments, creating groups, and participating in groups.
-</p>
-<p align="justify">
-- Gamification features such as daily challenges, achievements, leaderboard based on likes, weekly-monthly best.
-</p>
-<p align="justify">
-- If we would choose the Stable Diffusion or another modifiable model as our base model, we are planning to fine-tune the base model to get better results.
-</p>
-<p align="justify">
-- Since we will be developing an Android application, we are considering using Android Studio as the development environment and Kotlin, which is Google's preferred language for Android app development, as the development language.
-</p>
-<p align="justify">
-- Since models running locally require high system requirements in terms of computational power, we are considering running large image-generating models in the cloud, just like the other mobile applications we examined. Instead of using the cloud, we can perhaps use the APIs of ready-made applications.
-</p>
+<ul>
+  <li><p align="justify">In addition to creating an image as a result of the entered prompt, it would also be possible to create a story about the image.</p></li>
+  <li><p align="justify">Detailed social media features that enable interaction between users, such as adding friends, following, likes, comments, creating groups, and participating in groups.</p></li>
+  <li><p align="justify">Gamification features such as daily challenges, achievements, leaderboard based on likes, weekly-monthly best.</p></li>
+  <li><p align="justify">If we would choose the Stable Diffusion or another modifiable model as our base model, we are planning to fine-tune the base model to get better results.</p></li>
+  <li><p align="justify">Since we will be developing an Android application, we are considering using Android Studio as the development environment and Kotlin, which is Google's preferred language for Android app development, as the development language.</p></li>
+  <li><p align="justify">Since models running locally require high system requirements in terms of computational power, we are considering running large image-generating models in the cloud, just like the other mobile applications we examined. Instead of using the cloud, we can perhaps use the APIs of ready-made applications.</p></li>
+</ul>
+
 
 
 
