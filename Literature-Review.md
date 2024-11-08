@@ -23,7 +23,7 @@ This project aims to develop a mobile application that allows users to generate 
 # 1. <a name="_heading=h.30j0zll"></a> Introduction
 
 <p align="justify">
-Artificial Intelligence (AI) image generators is a concept of [artificial neural networks](https://www.altexsoft.com/blog/deep-learning/). These generators take an input [natural language](https://en.wikipedia.org/wiki/Natural_language) description and produce an image matching that description. In recent years, as a result of advances in deep neural networks, many text-to-image models were released such as OpenAI's [DALL-E 3](https://en.wikipedia.org/wiki/DALL-E_2), [Google Brain](https://en.wikipedia.org/wiki/Google_Brain)'s [Imagen](https://en.wikipedia.org/wiki/Imagen_\(Google_Brain\)) 3, Stability AI's [Stable Diffusion](https://en.wikipedia.org/wiki/Stable_Diffusion), and [Midjourney](https://en.wikipedia.org/wiki/Midjourney) [1]. What makes them important is their ability to fuse styles, concepts, and existing images to create artistic and contextually relevant images [2]. AI image generators are being used in various fields such as marketing, advertising, product design, prototyping and branding for generating a wide variety of options in a short period of time [3].
+Artificial Intelligence (AI) image generators is a concept of artificial neural networks. These generators take an input natural language description and produce an image matching that description. In recent years, as a result of advances in deep neural networks, many text-to-image models were released such as OpenAI's DALL-E 3, Google Brain's Imagen 3, Stability AI's Stable Diffusion, and Midjourney [1]. What makes them important is their ability to fuse styles, concepts, and existing images to create artistic and contextually relevant images [2]. AI image generators are being used in various fields such as marketing, advertising, product design, prototyping and branding for generating a wide variety of options in a short period of time [3].
 </p>
 
 <p align="justify">
@@ -53,12 +53,12 @@ In our Literature Review report, we examined papers, web, and mobile application
 |Diffusion Model (DM)|A Diffusion Model (DM) in the context of machine learning and artificial intelligence, is a type of generative model that has gained significant attention for its ability to generate high-quality, realistic images, texts, or sounds [6].|
 |Latent Diffusion Models (LDMs)|Latent Diffusion models are deep learning models that have recently emerged as a powerful high-resolution image generation and manipulation technique [7].|
 |Negative prompt|A negative prompt is a technique used in diffusion models. Allows users to specify what to exclude from the generated images. The impact of negative prompts is observed after positive prompts render corresponding content [8].|
-|Independent Hardware Vendor (IHV)|An Independent Hardware Vendor (IHV) is a company that designs, manufactures or sells hardware or [peripherals](https://en.wikipedia.org/wiki/Peripheral) compatible with [operating systems](https://en.wikipedia.org/wiki/Operating_system).</sup> Examples of Independent hardware vendors are [Nvidia](https://en.wikipedia.org/wiki/Nvidia), [Cisco Systems](https://en.wikipedia.org/wiki/Cisco) and [Intel](https://en.wikipedia.org/wiki/Intel) [9].|
+|Independent Hardware Vendor (IHV)|An Independent Hardware Vendor (IHV) is a company that designs, manufactures or sells hardware or peripherals compatible with operating systems.</sup> Examples of Independent hardware vendors are Nvidia, Cisco Systems and Intel [9].|
 |Mobile cloud computing (MCC)|MCC stands for Mobile Cloud Computing which is defined as a combination of mobile computing, cloud computing, and wireless network that come up together for purposes such as rich computational resources to mobile users, network operators, as well as to cloud computing providers [10].|
-|Neural Processing Units (NPU)|A neural processing unit (NPU) is a specialized computer microprocessor designed to mimic the processing function of the human brain. They are optimized for [artificial intelligence (AI)](https://www.ibm.com/topics/artificial-intelligence) [neural networks](https://www.ibm.com/topics/neural-networks), [deep learning](https://www.ibm.com/topics/deep-learning) and [machine learning](https://www.ibm.com/topics/machine-learning) tasks and applications [11]. |
+|Neural Processing Units (NPU)|A neural processing unit (NPU) is a specialized computer microprocessor designed to mimic the processing function of the human brain. They are optimized for artificial intelligence (AI) neural networks, deep learning and machine learning tasks and applications [11]. |
 |Intelligent radio access networks (Intelligent RAN)|Intelligent Radio Network Access is a network technology framework that uses artificial intelligence (AI) and advanced data processing techniques to optimize the allocation and management of radio network resources, such as spectrum, bandwidth, and transmission power.|
 
-*Figure 1 - Table of Definitions used in Literature Review Report*
+<p align="center"><em>Figure 1 - Table of Definitions used in Literature Review Report</em></p>
 
 
 # 3. <a name="_heading=h.3znysh7"></a> Reviewed Applications and Models
@@ -72,9 +72,9 @@ In this part of our literature review, we have mentioned the applications that w
 
 ![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig2_appName_Features.png) 
 
-*\* These applications have limited social media features, namely observing and liking the other users’ created images.*
 
-*Figure 2 - Mobile Text-to-Image Applications Comparison Table*
+<p align="center"><em>* These applications have limited social media features, namely observing and liking the other users’ created images.</em></p>
+<p align="center"><em>Figure 2 - Mobile Text-to-Image Applications Comparison Table</em></p>
 
 <p align="justify">
 Firstly, our analysis of existing mobile applications revealed a significant gap in the market for a mobile application that offers both a unique storytelling feature and robust social interaction. While most applications lack the capability to generate a story alongside an image based on a user's prompt, we believe this feature holds strong differentiation potential. Furthermore, we observed a lack of comprehensive social features in existing applications, with most offering limited functionality such as viewing and saving images created by others. We envision a social experience that includes friend connections, following, private image sharing, liking and commenting, leaderboards, weekly/monthly best filters, group creation, and participation – features that are currently missing or limited in most mobile applications. (The mentioned features are valid for mobile versions of existing applications; some applications may offer more similar features in their Web applications or Discord versions.) In this regard, starryai and Gencraft applications offer social media features similar to what we have thought to include in our application. While analyzing existing features, we have discovered additional functionalities such as predefined styles and negative prompt options and adding these functionalities could make our application competitive against the other applications.  Additionally, we are planning to incorporate gamification features such as challenges and achievements, inspired by existing applications, to enhance user engagement and encourage continued use.
@@ -82,6 +82,7 @@ Firstly, our analysis of existing mobile applications revealed a significant gap
 
 <p align="justify">
 Regarding technological choices, most applications remain opaque about their specific image generation models, cloud usage, and cloud providers. However, based on available information, Stable Diffusion and DALL-E 3 appear to be the dominant models used. In terms of cloud usage, when we examined the models that we can use to create images locally, we saw that this process requires high computational power, as we expected, and most phones, except for flagship high-end phones, will have difficulty meeting the system requirements of an application made using a model that runs locally. When we looked at what existing applications do in this regard, we did not see that they stated that they were using the cloud, except for Leonardo.Ai and Dream by WOMBO applications that use Amazon Web Services (AWS). However, we considered the statement of Vivek Bhakta, cofounder and head of infrastructure of WOMBO, “You don’t need the best smartphone to run our app because we do all the processing in the cloud”, for other applications as well, and considering the system requirements that are definitely not high for any application, the creation times, and the large AI models they use such as Stable Diffusion and DALL-E, we concluded that other applications also use the cloud for computation.
+
 ## <a name="_heading=h.2s8eyo1"></a>3.2 Reviewed Web Applications
 </p>
 
@@ -92,6 +93,7 @@ In the second part of our applications analysis, we have examined many of the ex
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig3_table_reviewedApp.png" alt="Figure 3 - List of Reviewed Web Applications">
 </p>
+
 
 <p align="center"><em>Figure 3 - List of Reviewed Web Applications</em></p>
 
