@@ -1,24 +1,17 @@
-Contents
 
-[1. Introduction	3](#_heading=h.30j0zll)
+| Table of Contents                                              |
+|----------------------------------------------------------------|
+| **[1. Introduction](#_heading=h.30j0zll)**                     |
+| **[2. Definitions](#_heading=h.1fob9te)**                      |
+| **[3. Reviewed Applications and Models](#_heading=h.3znysh7)** |
+| &nbsp;&nbsp;&nbsp;[3.1 Reviewed Mobile Applications](#_heading=h.qrbtml2d42y1) |
+| &nbsp;&nbsp;&nbsp;[3.2 Reviewed Web Applications](#_heading=h.2s8eyo1) |
+| &nbsp;&nbsp;&nbsp;[3.3 Reviewed Models](#_heading=h.17dp8vu)   |
+| &nbsp;&nbsp;&nbsp;[3.4 Comparison of Reviewed Models/Applications](#_heading=h.3rdcrjn) |
+| **[4. Limitations](#_heading=h.2et92p0)**                      |
+| **[5. Contributions](#_heading=h.tyjcwt)**                     |
+| **[References](#_heading=h.26in1rg)**                          |
 
-[2. Definitions	5](#_heading=h.1fob9te)
-
-[3. Reviewed Applications and Models	6](#_heading=h.3znysh7)
-
-[3.1 Reviewed Mobile Applications	6](#_heading=h.qrbtml2d42y1)
-
-[3.2 Reviewed Web Applications	9](#_heading=h.2s8eyo1)
-
-[3.3 Reviewed Models	11](#_heading=h.17dp8vu)
-
-[3.4 Comparison of Reviewed Models/Applications	13](#_heading=h.3rdcrjn)
-
-[4. Limitations	15](#_heading=h.2et92p0)
-
-[5. Contributions	16](#_heading=h.tyjcwt)
-
-[References	17](#_heading=h.26in1rg)
 
 
 
@@ -26,7 +19,7 @@ Contents
 
 This project aims to develop a mobile application that allows users to generate images from text prompts. Prior to development, we conducted a thorough literature review to inform our technological choices and feature design. This review encompassed academic studies, providing insights into potential technologies, their performance, advantages, and disadvantages. We also analyzed existing text-to-image generation applications, examining both their technological preferences (though detailed information was limited) and their feature sets. This analysis helped us identify potential differentiators for our application and pinpoint features that we believe will positively impact user experience and market success.
 
-1. # <a name="_heading=h.30j0zll"></a> Introduction
+# 1. <a name="_heading=h.30j0zll"></a> Introduction
 
 Artificial Intelligence (AI) image generators is a concept of [artificial neural networks](https://www.altexsoft.com/blog/deep-learning/). These generators take an input [natural language](https://en.wikipedia.org/wiki/Natural_language) description and produce an image matching that description. In recent years, as a result of advances in deep neural networks, many text-to-image models were released such as OpenAI's [DALL-E 3](https://en.wikipedia.org/wiki/DALL-E_2), [Google Brain](https://en.wikipedia.org/wiki/Google_Brain)'s [Imagen](https://en.wikipedia.org/wiki/Imagen_\(Google_Brain\)) 3, Stability AI's [Stable Diffusion](https://en.wikipedia.org/wiki/Stable_Diffusion), and [Midjourney](https://en.wikipedia.org/wiki/Midjourney) [1]. What makes them important is their ability to fuse styles, concepts, and existing images to create artistic and contextually relevant images [2]. AI image generators are being used in various fields such as marketing, advertising, product design, prototyping and branding for generating a wide variety of options in a short period of time [3].
 
@@ -45,7 +38,7 @@ In our Literature Review report, we examined papers, web, and mobile application
 
 
 
-2. # <a name="_heading=h.1fob9te"></a> Definitions
+# 2. <a name="_heading=h.1fob9te"></a> Definitions
 
 |**Definitions**||
 | :-: | :- |
@@ -62,7 +55,7 @@ In our Literature Review report, we examined papers, web, and mobile application
 *Figure 1 - Table of Definitions used in Literature Review Report*
 
 
-3. # <a name="_heading=h.3znysh7"></a> Reviewed Applications and Models
+# 3. <a name="_heading=h.3znysh7"></a> Reviewed Applications and Models
 
 In this part of our literature review, we have mentioned the applications that we have examined and their respective models and divided it into three parts as "Reviewed Mobile Applications", “Reviewed Web Applications”, "Reviewed Models", and “Comparison of Reviewed Models/Applications”.
 
@@ -88,6 +81,7 @@ In the second part of our applications analysis, we have examined many of the ex
 
 
 ![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig4_app_comparision.png)
+
 *Figure 4 - Web based Text-to-Image Applications Comparison Table*
 
 
@@ -148,11 +142,11 @@ In the below section, in order to get a general idea to see how each model produ
 
 *“Budgie in a suit.”*
 
-4. # <a name="_heading=h.2et92p0"></a>Limitations
+# 4. <a name="_heading=h.2et92p0"></a>Limitations
 
 Training diffusion models and generating images based on users’ prompts could require high computational power and storage. Mobile devices, for instance, are limited in processing power compared to modern computers' GPUs and TPUs. Today’s famous hardware vendors have been trying to increase the processing power for handling Artificial Intelligence and learning algorithms. NPUs on the other hand, are specialized processors that are designed specifically for optimizing the execution of deep learning models, and neural network processing [16]. Although high optimizations that NPUs give are not as powerful as cloud GPUs, they have lower power consumption compared to CPUs and GPUs when executing AI tasks and making them ideal for edge computing and mobile devices [16]. Another approach to use on mobile apps is cloud services. Cloud services provide better performance and quality images without relying on mobile devices’ limited hardware and NPUs [17]. To use cloud services in mobile apps there exist different methods like MCC, which is a method of using cloud service technology to deliver mobile apps. Furthermore, it enables us to target all mobile devices that can connect to the cloud services. There are a lot of cloud services available such as Amazon Web Services (AWS), Google Cloud Services (GCP), Microsoft Azure, IBM Cloud Services, and many more. However, there are some topics to be considered when using cloud technologies. Firstly, less network bandwidth can be an issue since MCCs require communication to be continuous. This means that a developer may face problems if the network being used is wireless. This is because wireless networks tend to be less reliable or possess low bandwidth [18]. Secondly, consumption of batteries is another problem. Cloud-based applications increase the use of the battery and would, therefore, consume it much more quickly [18]. Thirdly, operating system compatibility is important. The applications created using MCC will function on different operating systems. Therefore, the application must be compatible with operating system platforms like Android, iOS, and Windows Phone. To do so, the development team must possess knowledge regarding an IRNA or Intelligent Radio Network Access technique [18]. Lastly, there could be some security issues related to the use of MCCs.
 
-5. # <a name="_heading=h.2et92p0"></a>Contributions
+# 5. <a name="_heading=h.2et92p0"></a>Contributions
 
 In this section, we have added the things that could differentiate our potential application from the other existing applications. In addition, we have also included the models, programming tools, APIs etc. that we could use while developing our application.
 
