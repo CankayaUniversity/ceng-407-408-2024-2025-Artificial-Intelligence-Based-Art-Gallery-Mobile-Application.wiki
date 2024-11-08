@@ -1,16 +1,18 @@
 
-| Table of Contents                                              |
-|----------------------------------------------------------------|
-| **[1. Introduction](#_heading=h.30j0zll)**                     |
-| **[2. Definitions](#_heading=h.1fob9te)**                      |
-| **[3. Reviewed Applications and Models](#_heading=h.3znysh7)** |
-| &nbsp;&nbsp;&nbsp;[3.1 Reviewed Mobile Applications](#_heading=h.qrbtml2d42y1) |
-| &nbsp;&nbsp;&nbsp;[3.2 Reviewed Web Applications](#_heading=h.2s8eyo1) |
-| &nbsp;&nbsp;&nbsp;[3.3 Reviewed Models](#_heading=h.17dp8vu)   |
-| &nbsp;&nbsp;&nbsp;[3.4 Comparison of Reviewed Models/Applications](#_heading=h.3rdcrjn) |
-| **[4. Limitations](#_heading=h.2et92p0)**                      |
-| **[5. Contributions](#_heading=h.tyjcwt)**                     |
-| **[References](#_heading=h.26in1rg)**                          |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Table of Contents**  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **[1. Introduction](#_heading=h.30j0zll)**                                                                                                                                                     |
+| **[2. Definitions](#_heading=h.1fob9te)**                                                                                                                                                      |
+| **[3. Reviewed Applications and Models](#_heading=h.3znysh7)**                                                                                                                                |
+| &nbsp;&nbsp;&nbsp;[3.1 Reviewed Mobile Applications](#_heading=h.qrbtml2d42y1)                                                                                                                  |
+| &nbsp;&nbsp;&nbsp;[3.2 Reviewed Web Applications](#_heading=h.2s8eyo1)                                                                                                                         |
+| &nbsp;&nbsp;&nbsp;[3.3 Reviewed Models](#_heading=h.17dp8vu)                                                                                                                                  |
+| &nbsp;&nbsp;&nbsp;[3.4 Comparison of Reviewed Models/Applications](#_heading=h.3rdcrjn)                                                                                                         |
+| **[4. Limitations](#_heading=h.2et92p0)**                                                                                                                                                      |
+| **[5. Contributions](#_heading=h.tyjcwt)**                                                                                                                                                     |
+| **[References](#_heading=h.26in1rg)**                                                                                                                                                          |
+
+
 
 
 
