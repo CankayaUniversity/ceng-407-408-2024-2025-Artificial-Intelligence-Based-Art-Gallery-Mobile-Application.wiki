@@ -22,7 +22,7 @@ Contents
 
 
 
-Abstract
+# <a name="_heading=h.30j0zll"></a> Abstract
 
 This project aims to develop a mobile application that allows users to generate images from text prompts. Prior to development, we conducted a thorough literature review to inform our technological choices and feature design. This review encompassed academic studies, providing insights into potential technologies, their performance, advantages, and disadvantages. We also analyzed existing text-to-image generation applications, examining both their technological preferences (though detailed information was limited) and their feature sets. This analysis helped us identify potential differentiators for our application and pinpoint features that we believe will positively impact user experience and market success.
 
@@ -45,7 +45,7 @@ In our Literature Review report, we examined papers, web, and mobile application
 
 
 
-1. # <a name="_heading=h.1fob9te"></a> Definitions
+2. # <a name="_heading=h.1fob9te"></a> Definitions
 
 |**Definitions**||
 | :-: | :- |
@@ -62,7 +62,7 @@ In our Literature Review report, we examined papers, web, and mobile application
 *Figure 1 - Table of Definitions used in Literature Review Report*
 
 
-1. # <a name="_heading=h.3znysh7"></a> Reviewed Applications and Models
+3. # <a name="_heading=h.3znysh7"></a> Reviewed Applications and Models
 
 In this part of our literature review, we have mentioned the applications that we have examined and their respective models and divided it into three parts as "Reviewed Mobile Applications", “Reviewed Web Applications”, "Reviewed Models", and “Comparison of Reviewed Models/Applications”.
 
@@ -148,10 +148,11 @@ In the below section, in order to get a general idea to see how each model produ
 
 *“Budgie in a suit.”*
 
-1. # <a name="_heading=h.2et92p0"></a>Limitations
+4. # <a name="_heading=h.2et92p0"></a>Limitations
 
 Training diffusion models and generating images based on users’ prompts could require high computational power and storage. Mobile devices, for instance, are limited in processing power compared to modern computers' GPUs and TPUs. Today’s famous hardware vendors have been trying to increase the processing power for handling Artificial Intelligence and learning algorithms. NPUs on the other hand, are specialized processors that are designed specifically for optimizing the execution of deep learning models, and neural network processing [16]. Although high optimizations that NPUs give are not as powerful as cloud GPUs, they have lower power consumption compared to CPUs and GPUs when executing AI tasks and making them ideal for edge computing and mobile devices [16]. Another approach to use on mobile apps is cloud services. Cloud services provide better performance and quality images without relying on mobile devices’ limited hardware and NPUs [17]. To use cloud services in mobile apps there exist different methods like MCC, which is a method of using cloud service technology to deliver mobile apps. Furthermore, it enables us to target all mobile devices that can connect to the cloud services. There are a lot of cloud services available such as Amazon Web Services (AWS), Google Cloud Services (GCP), Microsoft Azure, IBM Cloud Services, and many more. However, there are some topics to be considered when using cloud technologies. Firstly, less network bandwidth can be an issue since MCCs require communication to be continuous. This means that a developer may face problems if the network being used is wireless. This is because wireless networks tend to be less reliable or possess low bandwidth [18]. Secondly, consumption of batteries is another problem. Cloud-based applications increase the use of the battery and would, therefore, consume it much more quickly [18]. Thirdly, operating system compatibility is important. The applications created using MCC will function on different operating systems. Therefore, the application must be compatible with operating system platforms like Android, iOS, and Windows Phone. To do so, the development team must possess knowledge regarding an IRNA or Intelligent Radio Network Access technique [18]. Lastly, there could be some security issues related to the use of MCCs.
-1. # <a name="_heading=h.tyjcwt"></a>Contributions
+
+5. # <a name="_heading=h.2et92p0"></a>Contributions
 
 In this section, we have added the things that could differentiate our potential application from the other existing applications. In addition, we have also included the models, programming tools, APIs etc. that we could use while developing our application.
 
@@ -191,7 +192,4 @@ In this section, we have added the things that could differentiate our potential
 
 
 
-[ref1]: Aspose.Words.a9531ee0-18fa-47f1-b1cb-9bf5d7e2e715.001.png
-[simge, sembol, kırmızı, karmin, ekran görüntüsü içeren bir resim
 
-Açıklama otomatik olarak oluşturuldu]: Aspose.Words.a9531ee0-18fa-47f1-b1cb-9bf5d7e2e715.003.png
