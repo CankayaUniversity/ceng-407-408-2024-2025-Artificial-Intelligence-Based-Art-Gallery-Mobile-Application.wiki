@@ -16,17 +16,19 @@
 
 
 # <a name="_heading=h.30j0zll"></a> Abstract
-
+<p align="justify">
 This project aims to develop a mobile application that allows users to generate images from text prompts. Prior to development, we conducted a thorough literature review to inform our technological choices and feature design. This review encompassed academic studies, providing insights into potential technologies, their performance, advantages, and disadvantages. We also analyzed existing text-to-image generation applications, examining both their technological preferences (though detailed information was limited) and their feature sets. This analysis helped us identify potential differentiators for our application and pinpoint features that we believe will positively impact user experience and market success.
+</p>
 
 # 1. <a name="_heading=h.30j0zll"></a> Introduction
 
+<p align="justify">
 Artificial Intelligence (AI) image generators is a concept of [artificial neural networks](https://www.altexsoft.com/blog/deep-learning/). These generators take an input [natural language](https://en.wikipedia.org/wiki/Natural_language) description and produce an image matching that description. In recent years, as a result of advances in deep neural networks, many text-to-image models were released such as OpenAI's [DALL-E 3](https://en.wikipedia.org/wiki/DALL-E_2), [Google Brain](https://en.wikipedia.org/wiki/Google_Brain)'s [Imagen](https://en.wikipedia.org/wiki/Imagen_\(Google_Brain\)) 3, Stability AI's [Stable Diffusion](https://en.wikipedia.org/wiki/Stable_Diffusion), and [Midjourney](https://en.wikipedia.org/wiki/Midjourney) [1]. What makes them important is their ability to fuse styles, concepts, and existing images to create artistic and contextually relevant images [2]. AI image generators are being used in various fields such as marketing, advertising, product design, prototyping and branding for generating a wide variety of options in a short period of time [3].
 
 The aim of this project is to develop an AI-powered mobile application that enables users to generate visual images through natural language processing and generative modeling techniques. This app, to be developed with Kotlin or Flutter, will use text prompts to produce an artwork in the specified style and generate a story that complements the artwork. Additionally, it will allow users to share their creations with others. The storage and generation of user data and artwork will be managed through cloud-based services like AWS or Azure. Through the platform, users can create their own virtual galleries, showcase their artwork, and interact with other artists.
 
 In our Literature Review report, we examined papers, web, and mobile applications related to our project. During the research, we searched for existing applications, models and cloud services. We classified properties of applications under some categories to observe advantages and disadvantages of them via investigating their architectures. We have also searched cloud services to determine their integrations with the examined model architectures. We have divided the rest of the Literature Review into the following sub-topics: Definitions, Reviewed Applications and Models, Limitations, Contributions and References.
-
+</p>
 
 
 
@@ -40,8 +42,8 @@ In our Literature Review report, we examined papers, web, and mobile application
 
 # 2. <a name="_heading=h.1fob9te"></a> Definitions
 
-|**Definitions**||
-| :-: | :- |
+|**Definitions**| **Descriptions**|
+| --- | --- |
 |Variational Autoencoders (VAEs)|Variational Autoencoders (VAEs) are generative models explicitly designed to capture the underlying probability distribution of a given dataset and generate novel samples [4].|
 |Generative Adversarial Network (GAN)|A generative adversarial network (GAN) is a machine learning (ML) model in which two neural networks compete by using deep learning methods to become more accurate in their predictions. GANs typically run unsupervised and use a cooperative zero-sum game framework to learn [5].|
 |Diffusion Model (DM)|A Diffusion Model (DM) in the context of machine learning and artificial intelligence, is a type of generative model that has gained significant attention for its ability to generate high-quality, realistic images, texts, or sounds [6].|
@@ -75,14 +77,20 @@ Regarding technological choices, most applications remain opaque about their spe
 
 In the second part of our applications analysis, we have examined many of the existing web applications like Bing Image Creator, DreamStudio, Canva etc. (the full list of examined web applications could be found in the Figure 2) As it could be seen from the Figure 3, most of the web applications are also using a type of Stable Diffusion model, as it was the case with most of the mobile applications.
 
-![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig3_table_reviewedApp.png)
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig3_table_reviewedApp.png" alt="Figure 3 - List of Reviewed Web Applications">
+</p>
 
-*Figure 3 - List of Reviewed Web Applications*
+<p align="center"><em>Figure 3 - List of Reviewed Web Applications</em></p>
 
 
-![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig4_app_comparision.png)
 
-*Figure 4 - Web based Text-to-Image Applications Comparison Table*
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig4_app_comparision.png" alt="Figure 4 - Web based Text-to-Image Applications Comparison Table">
+</p>
+
+<p align="center"><em>Figure 4 - Web based Text-to-Image Applications Comparison Table</em></p>
+
 
 
 
@@ -92,13 +100,14 @@ In the second part of our applications analysis, we have examined many of the ex
 
 ## <a name="_heading=h.17dp8vu"></a>3.3 Reviewed Models
 
-![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig5_model_comparision.png)
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig5_model_comparision.png" alt="Figure 5 - Text-to-Image Models Comparison Table">
+</p>
 
-*\* Stable Diffusion 1.5 requires 4-6 GB, 2.1 requires 4-6 GB, XL requires 8 GB, and XL Turbo requires 8 GBs of VRAM.*
+<p align="center"><em>* Stable Diffusion 1.5 requires 4-6 GB, 2.1 requires 4-6 GB, XL requires 8 GB, and XL Turbo requires 8 GBs of VRAM.</em></p>
+<p align="center"><em>** These models do not have a local usage option.</em></p>
+<p align="center"><em>Figure 5 - Text-to-Image Models Comparison Table</em></p>
 
-*\*\* These models do not have a local usage option.*
-
-*Figure 5 - Text-to-Image Models Comparison Table*
 
 
 
@@ -125,22 +134,24 @@ In the below section, in order to get a general idea to see how each model produ
 
 
 
-![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig6_genereted_img_prompt1.png)
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig6_genereted_img_prompt1.png" alt="Figure 6 - Generated Images by Stable Diffusion, DALL-E 3, and Midjourney models">
+</p>
+
+<p align="center"><em>Figure 6 - Generated Images by Stable Diffusion, DALL-E 3, and Midjourney models [12]</em></p>
+<p align="center"><em>“A close-up photographic portrait of a beautiful redhead woman with electric blue eyes.”</em></p>
 
 
 
 
 
-*Figure 6- Generated Images by Stable Diffusion, DALL-E 3, and Midjourney models [12]*
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig7_genereted_img_prompt2.png" alt="Figure 7 - Generated Images by various mobile applications’ models">
+</p>
 
-*“A close-up photographic portrait of a beautiful redhead woman with electric blue eyes.”*
+<p align="center"><em>Figure 7 - Generated Images by various mobile applications’ models</em></p>
+<p align="center"><em>“Budgie in a suit.”</em></p>
 
-
-![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig7_genereted_img_prompt2.png)
-
-*Figure 7 - Generated Images by various mobile applications’ models*
-
-*“Budgie in a suit.”*
 
 # 4. <a name="_heading=h.2et92p0"></a>Limitations
 
