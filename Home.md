@@ -12,8 +12,8 @@ Welcome to the ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-
 
 # Contents
 
-## Project Work Plan
+## Project Work Plan(https://docs.google.com/spreadsheets/d/1HOmoBnuDEB8gXhoN0MJ2JNrUpbcGAdlV/edit?usp=sharing&ouid=115770639323385028026&rtpof=true&sd=true)
 - [Project Work Plan](https://docs.google.com/spreadsheets/d/1HOmoBnuDEB8gXhoN0MJ2JNrUpbcGAdlV/edit?usp=sharing&ouid=115770639323385028026&rtpof=true&sd=true)
 
-## Literature Review
+## Literature Review()
 - [Literature Review]()
