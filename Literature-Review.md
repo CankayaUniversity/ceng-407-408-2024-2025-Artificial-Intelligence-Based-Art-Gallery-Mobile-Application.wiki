@@ -24,9 +24,13 @@ This project aims to develop a mobile application that allows users to generate 
 
 <p align="justify">
 Artificial Intelligence (AI) image generators is a concept of [artificial neural networks](https://www.altexsoft.com/blog/deep-learning/). These generators take an input [natural language](https://en.wikipedia.org/wiki/Natural_language) description and produce an image matching that description. In recent years, as a result of advances in deep neural networks, many text-to-image models were released such as OpenAI's [DALL-E 3](https://en.wikipedia.org/wiki/DALL-E_2), [Google Brain](https://en.wikipedia.org/wiki/Google_Brain)'s [Imagen](https://en.wikipedia.org/wiki/Imagen_\(Google_Brain\)) 3, Stability AI's [Stable Diffusion](https://en.wikipedia.org/wiki/Stable_Diffusion), and [Midjourney](https://en.wikipedia.org/wiki/Midjourney) [1]. What makes them important is their ability to fuse styles, concepts, and existing images to create artistic and contextually relevant images [2]. AI image generators are being used in various fields such as marketing, advertising, product design, prototyping and branding for generating a wide variety of options in a short period of time [3].
+</p>
 
+<p align="justify">
 The aim of this project is to develop an AI-powered mobile application that enables users to generate visual images through natural language processing and generative modeling techniques. This app, to be developed with Kotlin or Flutter, will use text prompts to produce an artwork in the specified style and generate a story that complements the artwork. Additionally, it will allow users to share their creations with others. The storage and generation of user data and artwork will be managed through cloud-based services like AWS or Azure. Through the platform, users can create their own virtual galleries, showcase their artwork, and interact with other artists.
+</p>
 
+<p align="justify">
 In our Literature Review report, we examined papers, web, and mobile applications related to our project. During the research, we searched for existing applications, models and cloud services. We classified properties of applications under some categories to observe advantages and disadvantages of them via investigating their architectures. We have also searched cloud services to determine their integrations with the examined model architectures. We have divided the rest of the Literature Review into the following sub-topics: Definitions, Reviewed Applications and Models, Limitations, Contributions and References.
 </p>
 
@@ -59,7 +63,9 @@ In our Literature Review report, we examined papers, web, and mobile application
 
 # 3. <a name="_heading=h.3znysh7"></a> Reviewed Applications and Models
 
+<p align="justify">
 In this part of our literature review, we have mentioned the applications that we have examined and their respective models and divided it into three parts as "Reviewed Mobile Applications", “Reviewed Web Applications”, "Reviewed Models", and “Comparison of Reviewed Models/Applications”.
+</p>
 
 ## <a name="_heading=h.qrbtml2d42y1"></a>3.1 Reviewed Mobile Applications
 
@@ -70,12 +76,18 @@ In this part of our literature review, we have mentioned the applications that w
 
 *Figure 2 - Mobile Text-to-Image Applications Comparison Table*
 
+<p align="justify">
 Firstly, our analysis of existing mobile applications revealed a significant gap in the market for a mobile application that offers both a unique storytelling feature and robust social interaction. While most applications lack the capability to generate a story alongside an image based on a user's prompt, we believe this feature holds strong differentiation potential. Furthermore, we observed a lack of comprehensive social features in existing applications, with most offering limited functionality such as viewing and saving images created by others. We envision a social experience that includes friend connections, following, private image sharing, liking and commenting, leaderboards, weekly/monthly best filters, group creation, and participation – features that are currently missing or limited in most mobile applications. (The mentioned features are valid for mobile versions of existing applications; some applications may offer more similar features in their Web applications or Discord versions.) In this regard, starryai and Gencraft applications offer social media features similar to what we have thought to include in our application. While analyzing existing features, we have discovered additional functionalities such as predefined styles and negative prompt options and adding these functionalities could make our application competitive against the other applications.  Additionally, we are planning to incorporate gamification features such as challenges and achievements, inspired by existing applications, to enhance user engagement and encourage continued use.
+</p>
 
+<p align="justify">
 Regarding technological choices, most applications remain opaque about their specific image generation models, cloud usage, and cloud providers. However, based on available information, Stable Diffusion and DALL-E 3 appear to be the dominant models used. In terms of cloud usage, when we examined the models that we can use to create images locally, we saw that this process requires high computational power, as we expected, and most phones, except for flagship high-end phones, will have difficulty meeting the system requirements of an application made using a model that runs locally. When we looked at what existing applications do in this regard, we did not see that they stated that they were using the cloud, except for Leonardo.Ai and Dream by WOMBO applications that use Amazon Web Services (AWS). However, we considered the statement of Vivek Bhakta, cofounder and head of infrastructure of WOMBO, “You don’t need the best smartphone to run our app because we do all the processing in the cloud”, for other applications as well, and considering the system requirements that are definitely not high for any application, the creation times, and the large AI models they use such as Stable Diffusion and DALL-E, we concluded that other applications also use the cloud for computation.
 ## <a name="_heading=h.2s8eyo1"></a>3.2 Reviewed Web Applications
+</p>
 
+<p align="justify">
 In the second part of our applications analysis, we have examined many of the existing web applications like Bing Image Creator, DreamStudio, Canva etc. (the full list of examined web applications could be found in the Figure 2) As it could be seen from the Figure 3, most of the web applications are also using a type of Stable Diffusion model, as it was the case with most of the mobile applications.
+</p>
 
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig3_table_reviewedApp.png" alt="Figure 3 - List of Reviewed Web Applications">
@@ -115,22 +127,42 @@ In the second part of our applications analysis, we have examined many of the ex
 
 
 
-
+<p align="justify">
 As a part of our research, we have examined various up-to-date text-to-image models, including FLUX.1, Ideogram 2.0, Imagen 3, DALL-E 3, Midjourney, StyleGAN3, and Stable Diffusion, to decide which model fits our needs the best, to be used on our application. We have extracted some valuable insights that could help us to make our decision, some of the most important ones in a compact form could be observed from the Figure 4, and the detailed comparisons are listed below:
+</p>
 
+<p align="justify">
 - Most of the models (except the hidden architecture ones, and StyleGAN3) are mainly based on the Stable Diffusion model.
+</p>
+<p align="justify">
 - Midjourney works through its Discord server and it could create high-quality images from the provided prompts, but unfortunately it does not provide any free alternative or provides an API.
+</p>
+<p align="justify">
 - DALL-E 3 has very limited free usage, but it could generate great images throughout most categories but it does not produce quality results when it comes to portrait/landscape generation sometimes [12].
+</p>
+<p align="justify">
 - Imagen 3 is a powerful model that could generate various realistic images according to the given prompts and could be run from Google's Gemini application without needing powerful local GPUs or an external cloud system, but because it is relatively new, we do not have extensive/detailed tutorials or documentation on how to integrate it with our application.
+</p>
+<p align="justify">
 - FLUX.1 is one of the newest models, produces fascinating outputs, and is open source, but it is comparably computationally expensive and generates the images in a longer period as, for the optimal usage, it requires one or more powerful graphics cards with at least 8 GBs of VRAM (for FLUX.1 [schnell]) [13].
-- Ideogram 2.0 is also a great model, which is capable of generating realistic images, but its free option is limited (only up to 40 images per day) [14]. 
-- StyleGAN3, differently from most of the other models, is based on a GAN. It has advantages like being open-source, and having an API ready to use, but it is computationally expensive as it is stated on their respective GitHub page, it requires 1-8 high-end NVIDIA GPUs with at least 12 GBs of VRAM [15]. 
+</p>
+<p align="justify">
+- Ideogram 2.0 is also a great model, which is capable of generating realistic images, but its free option is limited (only up to 40 images per day) [14].
+</p>
+<p align="justify">
+- StyleGAN3, differently from most of the other models, is based on a GAN. It has advantages like being open-source, and having an API ready to use, but it is computationally expensive as it is stated on their respective GitHub page, it requires 1-8 high-end NVIDIA GPUs with at least 12 GBs of VRAM [15].
+</p>
+<p align="justify">
 - Stable Diffusion, based on the Latent Diffusion Model (an improved version of a Diffusion Model), has lots of advantages, as when compared to the other models, it is one of the fastest, and one of the most computationally affordable one out of the models that are listed here. In addition, its source code is accessible and therefore open to possible modifications, has an API, and because of being present on a lot of applications and there have been some time since its first release, it has numerous tutorials, which improves its integrability drastically.
+</p>
+
+
 
 ## <a name="_heading=h.3rdcrjn"></a>3.4 Comparison of Reviewed Models/Applications
 
+<p align="justify">
 In the below section, in order to get a general idea to see how each model produces an output with respect to the given prompt, we have added sample images generated by some of these models, along with their respective prompts and model names. Additionally, we also have a subsection within this part, which compares the outputs of models of the mobile apps that we have analyzed to decide which specialized version of the Stable Diffusion model is the best to use, in case we would choose this model as our base model. 
-
+</p>
 
 
 
@@ -155,18 +187,35 @@ In the below section, in order to get a general idea to see how each model produ
 
 # 4. <a name="_heading=h.2et92p0"></a>Limitations
 
+<p align="justify">
 Training diffusion models and generating images based on users’ prompts could require high computational power and storage. Mobile devices, for instance, are limited in processing power compared to modern computers' GPUs and TPUs. Today’s famous hardware vendors have been trying to increase the processing power for handling Artificial Intelligence and learning algorithms. NPUs on the other hand, are specialized processors that are designed specifically for optimizing the execution of deep learning models, and neural network processing [16]. Although high optimizations that NPUs give are not as powerful as cloud GPUs, they have lower power consumption compared to CPUs and GPUs when executing AI tasks and making them ideal for edge computing and mobile devices [16]. Another approach to use on mobile apps is cloud services. Cloud services provide better performance and quality images without relying on mobile devices’ limited hardware and NPUs [17]. To use cloud services in mobile apps there exist different methods like MCC, which is a method of using cloud service technology to deliver mobile apps. Furthermore, it enables us to target all mobile devices that can connect to the cloud services. There are a lot of cloud services available such as Amazon Web Services (AWS), Google Cloud Services (GCP), Microsoft Azure, IBM Cloud Services, and many more. However, there are some topics to be considered when using cloud technologies. Firstly, less network bandwidth can be an issue since MCCs require communication to be continuous. This means that a developer may face problems if the network being used is wireless. This is because wireless networks tend to be less reliable or possess low bandwidth [18]. Secondly, consumption of batteries is another problem. Cloud-based applications increase the use of the battery and would, therefore, consume it much more quickly [18]. Thirdly, operating system compatibility is important. The applications created using MCC will function on different operating systems. Therefore, the application must be compatible with operating system platforms like Android, iOS, and Windows Phone. To do so, the development team must possess knowledge regarding an IRNA or Intelligent Radio Network Access technique [18]. Lastly, there could be some security issues related to the use of MCCs.
+</p>
 
 # 5. <a name="_heading=h.2et92p0"></a>Contributions
 
+<p align="justify">
 In this section, we have added the things that could differentiate our potential application from the other existing applications. In addition, we have also included the models, programming tools, APIs etc. that we could use while developing our application.
+</p>
 
-- In addition to creating an image as a result of the entered prompt it would also be possible to create a story about the image.
-- Detailed social media features that enable interaction between users, such as adding friends, following, likes, comments, creating groups and participating in groups.
+<p align="justify">
+- In addition to creating an image as a result of the entered prompt, it would also be possible to create a story about the image.
+</p>
+<p align="justify">
+- Detailed social media features that enable interaction between users, such as adding friends, following, likes, comments, creating groups, and participating in groups.
+</p>
+<p align="justify">
 - Gamification features such as daily challenges, achievements, leaderboard based on likes, weekly-monthly best.
-- If we would choose the Stable Diffusion or another modifiable model as our base model, we are planning to fine-tune the base model to get better results. 
+</p>
+<p align="justify">
+- If we would choose the Stable Diffusion or another modifiable model as our base model, we are planning to fine-tune the base model to get better results.
+</p>
+<p align="justify">
 - Since we will be developing an Android application, we are considering using Android Studio as the development environment and Kotlin, which is Google's preferred language for Android app development, as the development language.
-- Since models running locally require high system requirements in terms of computational power, we are considering running large image generating models in the cloud, just like the other mobile applications we examined. Instead of using the cloud, we can perhaps use the APIs of ready-made applications.
+</p>
+<p align="justify">
+- Since models running locally require high system requirements in terms of computational power, we are considering running large image-generating models in the cloud, just like the other mobile applications we examined. Instead of using the cloud, we can perhaps use the APIs of ready-made applications.
+</p>
+
 
 
 
