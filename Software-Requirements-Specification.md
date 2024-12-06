@@ -25,11 +25,15 @@
 
 ## 1.1 Purpose
 
+<p align="justify">
 The purpose of this document is to provide a detailed overview and description of the artificial intelligence-based art gallery mobile application. This document includes detailed information about the requirements of the project. It reflects the identified constraints and proposed software architecture.
+</p>
 
 ## 1.2 Scope
 
+<p align="justify">
 This mobile application, whose main feature is to enable users to create artworks and story for artworks using artificial intelligence models and share them on their profiles, also aims to increase the use of the basic features of the application with the gamification feature.
+</p>
 
 # 2\. General Description
 
@@ -50,15 +54,24 @@ This mobile application, whose main feature is to enable users to create artwork
 
 ## 2.2 User Characteristics
 
+<p align="justify">
 The application is designed to be highly accessible, enabling use by a broad audience. However, the primary target users are individuals who enjoy creating and sharing images using artificial intelligence and those with limited artistic skills who seek to express themselves visually through the app. This demographic is expected to form the core user base due to the app's ability to empower users to create visually appealing content effortlessly.
+</p>
 
 ## 2.3 Overview of The Document
 
+<p align="justify">
 This Software Requirement Specification (SRS) document provides a comprehensive description of the requirements for the development of AI Based Art Gallery Mobile Application. It is intended to align all stakeholders, including developers and project managers, with a clear understanding of the system’s objectives and functionalities. The document outlines both functional and non-functional requirements, as well as detailed interface specifications, to ensure the system meets the expectations of its users and stakeholders.
+</p>
 
+<p align="justify">
 The first section covers General Constraints and Assumptions, addressing any limitations or conditions under which the system is expected to operate.
+</p>
 
+<p align="justify">
 The second section focuses on Specific Requirements and is divided into multiple subsections. The Interface Requirements detail the interactions between the system and its environment, including the user interface, hardware interface, software interface, and communication interfaces. These are followed by the Functional Requirements, which describe the core features and operations of the system. The section also includes Use Cases, which provide practical scenarios illustrating how users will interact with the system and help validate its design by mapping requirements to real-world situations. Lastly, the Non-functional Requirements define essential system attributes such as performance, response time, reliability and security.
+</p>
+
 
 ## 2.4 General Constraints and Assumptions
 
@@ -81,71 +94,109 @@ The second section focuses on Specific Requirements and is divided into multiple
 
 1. **Login Page**
 
+<p align="justify">
 Login page is the first screen that appears when the application is first opened or the first screen that appears after user signs out. There are input text fields for users to enter their usernames and passwords. There is a "Login" button that will log the user, in if the information entered is correct and direct the user to the "Home" page, there is a "I forgot my password" button, which will direct the user to the "Confirmation" page, if the user has forgotten his/her password and if the user does not have an account, there is a "Sign Up" button that will redirect the user to the "Sign Up" page. A paper prototype of this page can be seen in Figure X.
+</p>
 
 2. **Sign Up Page**
 
+<p align="justify">
 On this page, there are input text fields for username, email, name, surname and password, which are the information required for users to sign up, and a "Sign Up" button to complete the process. A paper prototype of this page can be seen in Figure X.
+</p>
+
 
 3. **Confirmation Code Page**
 
+<p align="justify">
 This page is an intermediary page for redirecting to the "Change Password" Page, when the user forgets their password or wants to change their password. On this page, users enter their registered e-mail addresses into the input text field and can receive a confirmation code in their e-mails with the "Send Information Code" button, and after entering this code into the other input text field, they are redirected to the "Change Password" page using the "Submit" button. A paper prototype of this page can be seen in Figure X.
+</p>
+
 
 4. **Change Password Page**
 
+<p align="justify">
 On this page, there are input text fields where users can enter their new password and a "Change Password" button. A paper prototype of this page can be seen in Figure X.
+</p>
+
 
 5. **Upper Navigation Bar**
 
+<p align="justify">
 There are 2 pages navigation buttons in the navigation bar. The left button in the navigation bar takes you to the “Challenges and Achievements” page, and clicking the right button takes you to the “Hamburger Menu” Page.
+</p>
 
 6. **Bottom Navigation Bar**
 
+<p align="justify">
 There are 5 navigation buttons, which take the user to the related pages, in the navigation bar. Clicking the button in the middle takes the user to the "Home” page, which is also on our main page. When the button to the left of the middle is clicked, it takes the user to the "Discover" page, and the button to the right of the middle takes the user to the "Generate Artwork" page. The leftmost button in the navigation bar takes the user to the "Notifications" page, and clicking the rightmost button takes the user to the "Profile" page.
+</p>
 
 7. **Home Page**
 
+<p align="justify">
 Home page is the first screen that appears when the application is opened after the user logs in. On the Home page, posts shared by other users the user follows are listed below each other. This list is sorted by the "Newest" filter by default, and this filter can be changed to "Newest, Top Commented, Daily Best, Weekly Best, Monthly Best" options with the dropdown menu at the top left. The posts on this page have the artwork created by the artificial intelligence at the top, the story for this image created by the artificial intelligence below it, the prompt entered by the user to create this image below it, and at the bottom of the post, the profile picture and username of the user who shared this post on the left, and the "Comments", "Share" and "Like" buttons on the right, respectively. When the "Like" button is clicked, that is, when the post is liked, the background color of the button becomes red. When the "Comments" button is clicked, this post expands towards the bottom, with a text field at the top where the user can enter their comment, a button for sharing this comment, and all the comments made to this post listed below it. A paper prototype of this page can be seen in Figure X.
+</p>
+
 
 8. **Discover Page**
 
+<p align="justify">
 On the Discover page, unlike the "Home" page, users can see posts shared by other users other than the users they follow. On this page, instead of seeing the post in large size, 9 artworks (3x3) can be seen on a page and more can be discovered by scrolling left and right. This page also has the same filtering options as the "Home" page and the number of comments and likes received by the posts is displayed under them. To see the post in more detail, the user can click on the post to make it stand out as it was on the "Home" page (that is, artwork, story, prompt, profile picture and username of the user who shared this artwork, comment, share and like buttons below each other) and blur the background~~, a paper prototype for this can be seen in Figure X ,~~ the user can return to the normal state of this page by touching the blurred part. Users can also search by username and tags with the search bar at the top, and as a result of this search, users are directed to the "Search Results" page. A paper prototype of this page can be seen in Figure X.
+</p>
 
 9. **Search Results Page**
 
+<p align="justify">
 On this page, users see the results of their searches via the search bar on the "Discover" page. Users with usernames containing the word entered into the search bar appear at the top, and posts with tags matching the word entered into the search bar appear below them. At the top of this page, there is a search bar, just like on the "Discover" page. A paper prototype of this page can be seen in Figure X.
+</p>
 
 10. **Notifications Page**
 
+<p align="justify">
 The notifications page displays notifications that will come when other users the user follows share something, earn an achievement, or complete a challenge. On the left side of each notification, there is the profile photo of the user that the related with that notification, followed by the content of the notification. When a notification is clicked, the user is directed to the profile page of the other user included in that notification. A paper prototype of this page can be seen in Figure X.
+</p>
 
 11. **Challenges and Achievements Page**
 
+<p align="justify">
 Users are directed to this page by clicking the "Achievements" button under the "Hamburger" button at the top right of various pages. The Challenges section is first opened on this page and in this section, under the title "Challenge of the Day", there is a checkbox indicating whether this challenge has been completed and the content of the challenge, and below it, there is "Challenges of the Week" with same order. The paper prototype of this page can be seen in Figure X. The user can go to the Achievements section of this page by clicking the "Achievements" link at the top. In this section, achievements are shown one below the other. The checkboxes of completed achievements are checked, and the uncompleted achievements appear as a progress bar in the background.
+</p>
 
 12. **Profile (User’s and Other Users’) Page**
 
+<p align="justify">
 On the profile page, in the top middle, there is the user's profile photo and username, below them are the number of likes the user has made so far, the number of users this user follows and the number of comments this user has made so far, and below them are the number of people following this user. By clicking on the "Follows" or "Followers" links, the user can be directed to a page where the profile photos and usernames of the users being followed or following are listed. At the bottom of the page, the artworks previously created and shared by this user are located in a similar order to the "Discover" page. Here, as on the "Discover" page, the user can click on the artwork to bring that post to the front for more detailed viewing and blur the background. Users can view the "Profile" pages of other users by clicking on the username that shared the post at the bottom left of a post or on the "Notifications" page. The profile page of other users has the same order and functionality as described above, the only difference is the "Follow" button under the profile picture and username, which allows the logged-in user to follow this other user whose profile they are viewing.
+</p>
 
 13. **Hamburger Menu Page**
 
+<p align="justify">
 Users are directed to this page by clicking the "Hamburger" button at the top right of various pages. On this page, there is a "Settings" button that directs the user to the "Settings" page and a "Sign Out" button for the user to log out.
+</p>
 
 14. **Settings Page**
 
+<p align="justify">
 This page contains a "Change Password" button that directs the user to the "Confirmation" page, a "Language" dropdown menu that allows changing the language of the application, and a "Dark Mode" checkbox that changes the theme of the application.
+</p>
 
 15. **Generate Artwork Page**
 
+<p align="justify">
 On this page, which is one of the most important pages of the application, the user enters the prompt in the first input text field to be able to generate artwork, the negative prompt in the second input text field to indicate that they do not want it to be in the artwork to be created, if there is a preset style (cartoon, realistic, 1950s, anime...) that they want to choose under these, they can select it and under that, they can mark the checkbox whether a story should be created for this artwork to be created or not. After these sections are filled in, when the "Generate" button at the bottom of the page is clicked, the application is directed to the "Artwork Result and Publish" page where it will create and display the artwork.
+</p>
 
 16. **Artwork Result and Publish Page**
 
+<p align="justify">
 On this page, the user sees the artwork that will be produced by the system as a result of what s/he entered on the "Generate Artwork" page. Depending on the cloud service, the artwork is not created immediately, and during the time it takes to create it, the loading symbol appears where the artwork would normally appear, and other buttons are disabled during this time. Once the artwork has been created successfully and the buttons are enabled, the user can download the artwork to their device with the button at the bottom right of the area where the artwork is displayed. Depending on the "Add Story" checkbox on the "Generate Artwork" page, there will be a story generated by the system under the area where the artwork is displayed on this page. The user chooses who can see this artwork when he shares it with the checkboxes under the "Story" section by checking the "Public" and "Just Followers" checkboxes. The user enters tags in the "Add Tags" input text field located below this section. After the user enters the required fields, s/he can share his/her artwork and story by clicking the "Share" button at the bottom right of the page. When artworks are shared, they are added to the "My Artworks" section of the user's profile.
+</p>
 
 17. **Message/Error Pop-Up**
 
+<p align="justify">
 When an exception occurs while using the application or when the application needs to give any message, the application shows a pop-up message stating the reason for the error/message. The pop-up disappears when the user clicks on a part of the screen that does not contain a pop-up window.
+</p>
 
 ### 3.1.2 Hardware Interface
 
