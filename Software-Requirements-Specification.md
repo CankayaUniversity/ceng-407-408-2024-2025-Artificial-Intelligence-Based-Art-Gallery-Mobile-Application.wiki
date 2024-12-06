@@ -319,3 +319,13 @@ When an exception occurs while using the application or when the application nee
 <p align="center">
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/use_case_diagram.jpg" alt="Use Case of the Application">
 </p>
+
+### 3.1.7 Non-Functional Requirements
+
+- **Response Time**: The application has different acceptable response times according to the tasks. For search result return, response time should be at most 10 seconds, for image load, response time should be at most 5 seconds, for image and story generation, response time should be at most 10 minutes, according to the prompt and user's choice to create a story or not.
+
+- **Security**: The application has various security measures to prevent possible malevolent usage, namely; the prompt provided by the user cannot be more than 500 characters and it would be searched for most frequently used inappropriate keywords, that would cause images which are not suitable for every user, the user has only 3 consecutive chances to attempt to login in a minute, in case the person attempting to login is an unauthorized user, the user passwords are stored in a hashed manner.
+
+- **Performance**: The application should be able to handle 50 concurrent users with the promised response times.
+
+- **Reliability**: The application's main server should be available at all times except the pre-announced, at most half an hour, maintenance periods.
