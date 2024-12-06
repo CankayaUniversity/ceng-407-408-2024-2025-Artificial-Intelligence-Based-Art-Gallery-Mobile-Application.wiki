@@ -35,14 +35,18 @@ This mobile application, whose main feature is to enable users to create artwork
 
 ## 2.1 Glossary
 
-| Definitions |     |
-| --- |     | --- |
-| **Application Programming Interface (API)** | An API is a set of rules, tools, and protocols that allow different software applications to communicate with each other. |
-| **Content Delivery Network (CDN)** | A Content Delivery Network (CDN) is a system of servers located in different parts of the world that deliver content like images, videos, and website files to users more quickly. |
-| **Hamburger Menu** | A Hamburger Menu is a navigation menu that is typically hidden and represented by an icon with three horizontal lines (☰). |
-| **Negative Prompt** | A negative prompt is a concept used in text-to-image AI applications and allows users to specify what should not appear in the generated image. |
-| **Firebase Services** | Firebase services is a collection of cloud-based tools and services offered by GOOGLE to assist developers in building, improving, and scaling mobile and web applications. |
-| **HyperText Transfer Protocol Secure (HTTPS)** | HTTPS is an extension of HTTP protocol that is used to securely exchange data over the internet. |
+
+|**Definitions**| **Descriptions**|
+| --- | --- |
+|**Application Programming Interface (API)**|An API is a set of rules, tools, and protocols that allow different software applications to communicate with each other.|
+|**Content Delivery Network (CDN)**|A Content Delivery Network (CDN) is a system of servers located in different parts of the world that deliver content like images, videos, and website files to users more quickly.|
+|**Hamburger Menu**|A Hamburger Menu is a navigation menu that is typically hidden and represented by an icon with three horizontal lines (☰).|
+|**Negative Prompt**| A negative prompt is a concept used in text-to-image AI applications and allows users to specify what should not appear in the generated image.|
+|**Firebase Services**|Firebase services is a collection of cloud-based tools and services offered by GOOGLE to assist developers in building, improving, and scaling mobile and web applications.|
+|**HyperText Transfer Protocol Secure (HTTPS)**|HTTPS is an extension of HTTP protocol that is used to securely exchange data over the internet.|
+
+
+<p align="center"><em>Table 1 - Table of Definitions used in Software Requirements Specification</em></p>
 
 ## 2.2 User Characteristics
 
