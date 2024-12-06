@@ -324,6 +324,8 @@ When an exception occurs while using the application or when the application nee
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/use_case_diagram.jpg" alt="Use Case of the Application">
 </p>
 
+<p align="center"><em>Figure 1 - Use Case Diagram of the Application</em></p>
+
 Use Case Name: Login
 
 Authors: Mertcan Zafer
