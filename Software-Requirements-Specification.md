@@ -324,6 +324,592 @@ When an exception occurs while using the application or when the application nee
   <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/use_case_diagram.jpg" alt="Use Case of the Application">
 </p>
 
+Use Case Name: Login
+
+Authors: Mertcan Zafer
+
+Actors: User, System
+
+Overview: A registered user logs into the application by entering the required information.
+
+References: R1, R2
+
+Related Use Cases: Go to Login Page, Show Error Pop-Up Message, Change Password, Send Confirmation Code, Sign Up
+
+Typical Flow Description:
+
+1. The user goes to “Login Page” to log into the application
+2. The system asks the user to input username and password
+3. The user enters the username and password into the text boxes.
+4. The user presses “Login” button to log into the application.
+5. The system checks the username and password information inputted by the user, with the user’s data in database.
+6. The user logs in successfully and goes to the main application.
+
+Alternative Flow Description:
+
+3a.
+
+1. The user presses “I forgot my password” link to change the password.
+2. The system asks the user to input mail.
+3. The user enters an email into the text box and clicks “Send confirmation code” button.
+4. The system validates email and sends a confirmation code to the corresponding email address.
+5. The user enters the confirmation code into the text box.
+6. The user is directed to password change page.
+7. The system asks the user to input the new password.
+8. The user inputs the new password into the text box and reenters the password into the “confirm password” text box.
+9. The user clicks “Change password” button.
+10. The system updates the password and overwrites the information into the database.
+
+3b.
+
+1. The system checks the given password with the password in the confirm password field.
+2. The system gives a warning to user as “Confirm password and new Password must be same!!”.
+3. The user clicks “Change password” button.
+4. The system updates the password and overwrites the information into the database
+
+5a.
+
+1. The password or username is not matched with the information on the database. The system gives a warning message to the user
+2. The user enters the correct information into the text boxes and presses “Login” button
+3. The system checks the username and password information inputted by the user, with the user’s data in database.
+4. The user logs in successfully and goes to the main application.
+
+Use Case Name: Sign Up
+
+Authors: Mertcan Zafer
+
+Actors: User, System
+
+Overview: The user registers to the application to be able to log into the application
+
+References: R3
+
+Related Use Cases: Go to Login Page, Show Error Pop-Up Message
+
+Typical Flow Description:
+
+1. The user goes to login page.
+2. The user clicks “Click here” link to create a new account.
+3. The system directs the user to the Account page and wants the user to fill the necessary fields.
+4. The user sequentially enters username, mail, name and surname, password, and confirm password.
+5. The user presses “Sign Up” button.
+6. The system creates a new user account and adds it into the database.
+7. The user redirects to the login page.
+
+Alternative Flow Description:
+
+5a
+
+1. The system checks if the mail address is a valid address and not already registered before.
+2. The system gives a warning message to user to input a valid email address.
+3. The user reenters a correct email address and presses “Sign Up” button.
+4. The system creates a new user account and adds it into the database.
+5. The user redirects to the login page.
+
+5b
+
+1. The system checks whether any of the given fields are incorrect.
+2. The system warns the user to correct the invalid inputs with Pop-up messages.
+3. The user reenters the correct inputs to given fields and presses “Sign Up” button.
+4. The system creates a new user account and adds it into the database.
+5. The user redirects to the login page.
+
+Use Case Name: Go to Generate Artwork Page
+
+Authors: Mertcan Zafer
+
+Actors: User, System
+
+Overview: The user creates an artwork with specified features using prompts and Artificial intelligence.
+
+References: R28, R29, R30, R31
+
+Related Use Cases: Check Add Story Option, Select Preset Style, Enter Prompt, Generate Artwork, Select Visibility Status, Share Artwork, Download Artwork, Add Tags
+
+Typical Flow Description:
+
+1. The user wants to create a new artwork.
+2. The user presses “Art” icon on the navigation bar, and the system directs the user to generate Artwork page.
+3. The system wants the user to enter specific information before generating the artwork.
+4. The user enters prompt into the “Prompt message text box”.
+5. The user selects one of the Preset styles for his/her artwork.
+6. The selects add story button from the “Add story” check circle field.
+7. The user presses “Generate” button to get the artwork.
+8. The system collects inputs from the user and sends them to the cloud services.
+9. The system’s artificial intelligence model produces an artwork based on the given information and sends the generated artwork to the application.
+10. The system generates a story based on the generated artwork and the user input using artificial intelligence.
+11. The system directs the user to another page including the image and detailed information about the image.
+12. The user chooses the visibility of the image whether it is public or just followers.
+13. The user inputs a tag name for the artwork and presses “Share the artwork” icon to send the artwork to the user’s profile.
+14. The system directs the user to his/her profile page.
+
+Alternative Flow Description:
+
+6a.
+
+1. The user doesn’t select “add story” option for his/her artwork.
+2. The user presses “Generate” button to get the artwork.
+3. The system collects inputs from the user and sends them to the cloud services.
+4. The system’s artificial intelligence model produces an artwork based on the given information and sends the generated artwork to the application.
+5. The system directs the user to another page including the image and detailed information about the image.
+6. The user chooses the visibility of the image whether it is public or just followers.
+7. The user inputs a tag name for the artwork and presses “Share the artwork” icon to send the artwork to the user’s profile.
+8. The system directs the user to his/her profile page.
+
+7a.
+
+1. The system validates the user inputs and gives a warning pop up message that one of those information is either missing or not suitable with the system’s generating artwork rules (The user prompts might include incorrect or inconvenient information).
+2. The user reenters these fields properly.
+3. The user repeats the same steps from the Typical Flow Description.
+
+9a.
+
+1. The system’s artificial intelligence model might not generate the artwork due to an undefined behavior of the system’s backend (Internet connection might be not stable or generating image process can exceed the model’s limits).
+2. The system never directs the user to the artwork page and gives an error message to the user with error information and details.
+
+11a.
+
+1. The user wants to download the generated artwork
+2. The user clicks download button on to bottom right of the corner of the artwork
+3. The user chooses a file format (jpeg, png, pdf) to download the artwork.
+4. The image is downloaded to the user’s downloads folder on the device.
+5. The user follows the same steps in the Typical Flow Description.
+
+12a.
+
+1. The user chooses the “public” option for visibility of the artwork.
+2. The user inputs a tag name for the artwork and presses “Share the artwork” icon to send the artwork to the user’s profile.
+3. The system directs the user to his/her profile page.
+4. The system makes the artwork visible to all users of the application
+
+12b.
+
+1. The user chooses the “just followers” option for visibility of the artwork.
+2. The user inputs a tag name for the artwork and presses “Share the artwork” icon to send the artwork to the user’s profile.
+3. The system directs the user to his/her profile page.
+4. The system makes the artwork visible to only followers of the user.
+
+13a.
+
+1. The user does not provide a tag name for the artwork or give a unique tag name.
+2. The system gives a warning message to the user to input a valid tag name.
+3. The system directs the user to his/her profile page.
+4. The system makes the artwork visible to all users of the application or only followers of the user based on the visibility option of the artwork.
+
+Use Case Name: View Own Profile Page
+
+Authors: Mertcan Zafer
+
+Actors: User
+
+Overview: The user views his/her own profile, where user can see the number of likes, comments, followers and views previously created artworks.
+
+References: R23
+
+Related Use Cases: Go to Own Profile Page, View Followers/Followed List Users’ List, Inspect Artwork, Visit Related User’s Profile
+
+Typical Flow Description:
+
+1. The user navigates to the “My Profile” page using the button on the far right of the bottom navigation bar
+2. The user views his/her own profile page.
+3. The user wants to inspect his/her artwork by clicking onto them from “My Artworks” part.
+4. The user views the details of their artworks such as number of likes, comments, and the users who liked or commented on their artworks.
+5. The user wants to see her/his followers/followed list.
+6. The user clicks "X (number) Follows" or "X (number) Followers" text (link) located under the profile photo and username on the "My Profile" Page.
+7. The user views all her/his followers with their username and profile photos. The user scrolls down the list to see more people from the list.
+
+Alternative Flow Description:
+
+3a
+
+1. The user wants to see settings and other options by clicking “Hamburger menu” button at the top right of the Profile page.
+2. The user presses “Sign out” button to sign out.
+3. The user follows the steps from Use case “Sign Out”.
+
+3b
+
+1. The user presses “Settings” button to see settings of the application.
+2. The user follows the steps from Use case “Go to settings Page”.
+
+3c
+
+1. The user wants to see “Challenges and Achievements list” by clicking the “Achievement cup” icon under the Hamburger menu.
+2. The user follows the steps from Use case “Go to Challenges Page”.
+
+Use Case Name: View Notifications
+
+Authors: Emre Şahin Demirbaş
+
+Actors: User
+
+Overview: This use case allows the user to view his/her notifications.
+
+References: R8, R15, R16
+
+Related Use Cases: Go to Notifications Page, Visit the Related User's Profile
+
+Typical Flow Description:
+
+1\. The user wants to see his/her notifications.
+
+2\. The user navigates to the notifications page.
+
+3\. The user observes his/her notifications in list format, could swipe the screen to right see more.
+
+Alternative Flow Description:
+
+2a.
+
+1\. The user wants to visit the profile of the user who is related with that notification.
+
+2\. The user touches on the respective artwork creator's profile picture.
+
+3\. The user views the related user's profile details.
+
+Use Case Name: See Followers' Posts in Flow Format
+
+Authors: Emre Şahin Demirbaş
+
+Actors: User
+
+Overview: This use case allows the user to view his/her followers' posts in flow format.
+
+References: R4, R5, R6, R7, R8,
+
+Related Use Cases: Go to Home Page, Filter the Artworks, Visit the Related User's Profile, Like a Post, Comment on a Post, Share a Post
+
+Typical Flow Description:
+
+1\. The user wants to see the artworks that are created by his/her followers.
+
+2\. The user touches on home page button on the navigation bar if he/she is on another page, otherwise on first opening of the app this is the default page.
+
+3\. The user views his/her followers' posts one below the other in a free scrolling form, could scroll down to see more artworks.
+
+Alternative Flow Description:
+
+2a.
+
+1\. The user wants to filter the artworks' displaying order.
+
+2\. The user taps on the filtering bar.
+
+3\. The user selects a filtering option from the drop-down list.
+
+4\. The user views his/her followers' artworks in a filtered manner.
+
+2b.
+
+1\. The user wants to visit the profile of an artwork's creator.
+
+2\. The user touches on the respective artwork creator's profile picture.
+
+3\. The user views the related user's profile details.
+
+2c.
+
+1\. The user wants to like a post.
+
+2\. The user touches on the heart icon below the respective post.
+
+3\. The user observes that the heart icon changes its color from white to red.
+
+2d.
+
+1\. The user wants to comment on a post.
+
+2\. The user touches on the comment bubble icon.
+
+3\. The user enters his/her desired text with the help of the touchscreen-keyboard.
+
+4\. The user clicks on the "Post the Comment" button.
+
+5\. The user sees his/her comment in the comment section of the related artwork.
+
+2e.
+
+1\. The user wants to share a post.
+
+2\. The user clicks on the share icon.
+
+3\. The user selects the platform that he/she wants to share the artwork on.
+
+4\. The user views a message on the screen, informing the result of the sharing operation.
+
+Use Case Name: Go to Challenges Page
+
+Authors: Emre Şahin Demirbaş
+
+Actors: User
+
+Overview: This use case allows the user to navigate to the challenges page, which includes two sections as "Challenges" and "Achievements", where the user could observe the current challenges and observe his/her achievements.
+
+References: R17, R18, R19
+
+Related Use Cases: View Challenges, Go to Achievements Page, View Achievements
+
+Typical Flow Description:
+
+1\. The user wants to check out the current challenges.
+
+2\. The user taps on the trophy icon on the screen.
+
+3\. The user observes the ongoing challenges.
+
+Alternative Flow Description:
+
+2a.
+
+1\. The user wants to check out his/her achievements.
+
+2\. The user touches on "Achievements" text to go to the achievements page.
+
+3\. The user views his/her achievements with their completion progresses if not have fully completed, otherwise the achievements have "tick" symbols on their names' left-hand side.
+
+Use Case Name: Sign Up
+
+Authors: Mehmet Emre Kılınç
+
+Actors: User, System
+
+Overview: This use case captures of the sign-up process of a new user who is not registered to the application.
+
+References: (Requirementler)
+
+Related Use Cases: Go to Login Page, Show Error Pop-Up Message
+
+Typical Flow Description:
+
+1\. A new user who does not have an account for the application wants to sign up to the application.
+
+2\. User goes to the "Login" page, which is the first page that opens when the user opens the application.
+
+3\. The user goes to the "Sign Up" page by clicking on the "Click here" link in the text "Don't have an account? Click here to sign up" on the "Login" page.
+
+4\. The user fills in the username, mail, name surname, password and confirm password input text fields on the "Sign Up" page and clicks the "Sign Up" button.
+
+5\. The system signs up the new user.
+
+Alternative Flow Description:
+
+4a.
+
+1\. The user left one or more of the required input text fields blank.
+
+2\. The system shows a pop-up error message regarding filling in mandatory fields.
+
+4b.
+
+1\. A user who has signed up with the entered email is already signed up in the system.
+
+2\. The system shows a pop-up error message that such a user already exists.
+
+Use Case Name: Go to Settings Page
+
+Authors: Mehmet Emre Kılınç
+
+Actors: User
+
+Overview: This use case captures the process of going to the "Settings page", which allows the user to make various changes to the application settings.
+
+References: (Requirementler)
+
+Related Use Cases: Go to Hamburger Menu, Change Color Theme, Change Language, Change Password
+
+Typical Flow Description:
+
+1\. User is logged in to the system.
+
+2\. The user wants to go to the "Settings" page where s/he can change some settings of the application.
+
+3\. The user goes to the "Hamburger Menu" page by clicking on the symbol to the right of the top navigation bar.
+
+4\. The user goes to the "Settings" page by clicking the "Settings" button on this page.
+
+5\. The user sees the application's settings that are allowed to be changed.
+
+Alternative Flow Description:
+
+5a.
+
+1\. The user wants to change the language of the application.
+
+2\. The user clicks on the "Language" dropdown list and selects the language they want to change.
+
+3\. The system changes the language of the application.
+
+5b.
+
+1\. The user wants to change the theme of the application.
+
+2\. The user checks or unchecks the "Dark Mode" checkbox depending on the theme s/he wants.
+
+3\. The system changes the theme of the application.
+
+5c.
+
+1\. The user wants to change his/her password.
+
+2\. The user clicks on the "Change Password" button and goes to the "Confirmation" page.
+
+3\. The user enters the e-mail he/she registered with in the system into the "Enter your e-mail" input text box and clicks the "Send Confirmation Code" button.
+
+4\. The system sends a confirmation code to the entered e-mail.
+
+5\. The user enters the incoming confirmation code into the "Confirmation Code" input text field on the page and clicks the "Change Password" button.
+
+6\. The system checks the confirmation code and if it is correct, it directs the user to the "Password Change" page. If it is incorrect, it shows a pop-up error message.
+
+7\. The user fills in the "New Password" and "Confirm Password" input text fields and clicks the "Change Password" button.
+
+8\. If the new passwords in the entered fields match, the system changes the user's password and displays a pop-up success message about it. If it does not match, it shows a pop-up error message about it.
+
+Use Case Name: View Posts
+
+Authors: Tunahan Gültekin
+
+Actors: User
+
+Overview: The user sees artworks of user that follows.
+
+References:
+
+Related Use Cases: Go to discover page, Inspect artwork
+
+Typical Flow Description:
+
+1\. The user wants to view publicly shared artworks.
+
+2\. The user goes to the discover page from the bottom navigation bar.
+
+3\. The user can view publicly shared artworks and can change posts by swiping left and right.
+
+Alternative Flow Description: -
+
+Use Case Name: Search
+
+Authors: Tunahan Gültekin
+
+Actors: User
+
+Overview: The user searches for artwork or users.
+
+References: R13
+
+Related Use Cases: Go to discover page, Go to search results page
+
+Typical Flow Description:
+
+1. The user wants to search for a person or artwork.
+2. The user goes to the discover page from the bottom navigation bar.
+3. The user clicks on the search bar and performs a search.
+4. The user sees the search results page prepared by the system on the page that opens.
+
+Alternative Flow Description: -
+
+Use Case Name: Sign Out
+
+Authors: Tunahan Gültekin
+
+Actors: User
+
+Overview: The user signs out of their account.
+
+References: R24
+
+Related Use Cases: -
+
+Typical Flow Description:
+
+1. The user wants to sign out of his / her account.
+2. The user clicks on the hamburger menu icon at the top right of the screen.
+3. The user clicks on the sign out button on the page that opens and logs out.
+
+Alternative Flow Description: -
+
+Use Case Name: Change Password
+
+Authors: Batuhan Özer
+
+Actors: User, System
+
+Overview: This use case allows the user to change his/her login password
+
+References: R25
+
+Related Use Cases: Go to Settings Page
+
+Typical Flow Description:
+
+1. User navigates to change password page from the settings page
+2. User views the current password and new password fields
+3. User fills the empty fields
+4. Users click the change password button
+5. Users direct to the settings page
+
+Alternative Flow Description:
+
+2a.
+
+1. User navigates to change password page from the settings page
+2. User views the current password and new password fields
+3. User does not fill all the empty fields
+4. Users click the change password button
+5. System shows an error message pop-up
+6. Users direct to the change password page again
+
+Use Case Name: Go to Artwork Result and Publish Page
+
+Authors: Batuhan Özer
+
+Actors: User, System
+
+Overview: This use case allows user to download and share the generated artwork
+
+References: R31
+
+Related Use Cases: Add Tags, Generate Artwork, Select Visibility Status (Public/Private), Share Artwork, Download Artwork
+
+Typical Flow Description:
+
+1. User navigates to Artwork Result and Publish Page
+2. User selects visibility status (Public/Private)
+3. User adds tags to the artwork
+4. User shares the artwork
+
+Alternative Flow Description:
+
+2a.
+
+1. User navigates to Artwork Result and Publish Page
+2. User doesn’t fill the one/none of the visibility status and tags fields
+3. User shares the artwork
+4. System shows error messages pop-up
+5. User is directed to the Artwork Result and Publish Page
+
+2b.
+
+1. User navigates to Artwork Result and Publish Page
+2. User fills the none/one/both visibility status and tags fields
+3. User downloads the artwork
+
+Use Case Name: Go to Achievements Page
+
+Authors: Batuhan Özer
+
+Actors: User, System
+
+Overview: This use case allows user to see his/her achievement process
+
+References: R18
+
+Related Use Cases: Go to Challenges Page, View Achievements
+
+Typical Flow Description:
+
+1. User navigates Achievements Page
+2. User view achievement process (completed/In progress) of each achievement
+
 ### 3.1.7 Non-Functional Requirements
 
 - **Response Time**: The application has different acceptable response times according to the tasks. For search result return, response time should be at most 10 seconds, for image load, response time should be at most 5 seconds, for image and story generation, response time should be at most 10 minutes, according to the prompt and user's choice to create a story or not.
