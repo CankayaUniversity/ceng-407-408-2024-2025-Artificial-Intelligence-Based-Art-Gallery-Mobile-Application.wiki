@@ -131,6 +131,10 @@ There are 2 pages navigation buttons in the navigation bar. The left button in t
 There are 5 navigation buttons, which take the user to the related pages, in the navigation bar. Clicking the button in the middle takes the user to the "Home” page, which is also on our main page. When the button to the left of the middle is clicked, it takes the user to the "Discover" page, and the button to the right of the middle takes the user to the "Generate Artwork" page. The leftmost button in the navigation bar takes the user to the "Notifications" page, and clicking the rightmost button takes the user to the "Profile" page.
 </p>
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/Ui1.jpg" alt="User Interface 1">
+</p>
+
 7. **Home Page**
 
 <p align="justify">
@@ -156,6 +160,10 @@ On this page, users see the results of their searches via the search bar on the 
 The notifications page displays notifications that will come when other users the user follows share something, earn an achievement, or complete a challenge. On the left side of each notification, there is the profile photo of the user that the related with that notification, followed by the content of the notification. When a notification is clicked, the user is directed to the profile page of the other user included in that notification. A paper prototype of this page can be seen in Figure X.
 </p>
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/Ui2.jpg" alt="User Interface 2">
+</p>
+
 11. **Challenges and Achievements Page**
 
 <p align="justify">
@@ -166,6 +174,10 @@ Users are directed to this page by clicking the "Achievements" button under the 
 
 <p align="justify">
 On the profile page, in the top middle, there is the user's profile photo and username, below them are the number of likes the user has made so far, the number of users this user follows and the number of comments this user has made so far, and below them are the number of people following this user. By clicking on the "Follows" or "Followers" links, the user can be directed to a page where the profile photos and usernames of the users being followed or following are listed. At the bottom of the page, the artworks previously created and shared by this user are located in a similar order to the "Discover" page. Here, as on the "Discover" page, the user can click on the artwork to bring that post to the front for more detailed viewing and blur the background. Users can view the "Profile" pages of other users by clicking on the username that shared the post at the bottom left of a post or on the "Notifications" page. The profile page of other users has the same order and functionality as described above, the only difference is the "Follow" button under the profile picture and username, which allows the logged-in user to follow this other user whose profile they are viewing.
+</p>
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/Ui3.jpg" alt="User Interface 3">
 </p>
 
 13. **Hamburger Menu Page**
