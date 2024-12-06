@@ -315,3 +315,7 @@ When an exception occurs while using the application or when the application nee
 <table><tbody><tr><th><p>Reference No</p></th><th><p>R32</p></th></tr><tr><td><p>Functional Requirement</p></td><td><p>Observe search results</p></td></tr><tr><td><p>Description</p></td><td><p>The user can observe the searched users and their art works</p></td></tr><tr><td><p>Input(s)</p></td><td><p>Touch input from the device’s touchscreen</p></td></tr><tr><td><p>Processing</p></td><td><ol><li>The user can choose other users from the user list by pressing the profile picture of that user</li><li>The application directs the user to the profile page of the person that the user chose.</li><li>The user can press an artwork from the Arts list and can observe the art in detail.</li></ol></td></tr><tr><td><p>Exception(s)</p></td><td><p>-</p></td></tr><tr><td><p>Output(s)</p></td><td><p>The user can view the existing artworks and other users’ profiles</p></td></tr></tbody></table>
 
 ### 3.1.6. Use Cases
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/use_case_diagram.jpg" alt="Use Case of the Application">
+</p>
