@@ -88,13 +88,26 @@ The application also emphasizes sharing and community interaction. Users can sha
 
 # 3\. System Architecture
 
+
 ## 3.1 Architecture Diagram
 
 Our project follows the MVVM (Model-View-ViewModel) architectural pattern, ensuring a clear separation of concerns between the user interface and business logic. This approach enhances code maintainability, testability, and scalability, making it well-suited for complex applications.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ArchitecturalDiagram.png" alt="">
+</p>
+
 ## 3.2 Class Diagram
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ClassDiagram.png" alt="">
+</p>
+
 ## 3.3 ER Diagram
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ERD.jpeg" alt="">
+</p>
 
 ## 3.4 System Modeling
 
@@ -106,19 +119,39 @@ Covers Login, Sign-Up, sending and confirming verification codes, and the confir
 
 **Diagram 1**
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/LoginSequenceDiagram.jpeg" alt="">
+</p>
+
 **Diagram 2**
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/SignupSequenceDiagram.jpeg" alt="">
+</p>
 
 #### 3.4.1.2. Notifications Management
 
 Design and functionality of the notifications page.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/NotificationSD.jpeg" alt="">
+</p>
+
 #### 3.4.1.3. Search and Profile Navigation
 
 Covers the search page, search result page, and basic profile navigation.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/DiscoverPageSD.jpeg" alt="">
+</p>
+
 #### 3.4.1.4. Home and Profile Interaction
 
 Covers the home page, selected item view on the home page, and basic profile navigation
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/HomePageSD.png" alt="">
+</p>
 
 #### 3.4.1.5. Creative Content Generation
 
@@ -126,19 +159,39 @@ Features related to generating artwork and storytelling, including the artwork r
 
 **Diagram 1**
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/GenerateArtworkSD.jpeg" alt="">
+</p>
+
 **Diagram 2**
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/StoryPageSD.jpeg" alt="">
+</p>
 
 #### 3.4.1.6. Challenges and Achievements
 
 Design and functionality of the challenge page and the achievements page.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ChallengePageSD.png" alt="">
+</p>
+
 #### 3.4.1.7. User Settings and Navigation
 
 Covers the hamburger menu, settings page, and changes password functionality.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/HamburgerMenuSD.png" alt="">
+</p>
+
 #### 3.4.1.8. Personal Profile Management
 
 Features related to the user's profile page.
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ProfilePageSD.jpeg" alt="">
+</p>
 
 ### 3.4.2 Activity Diagram
 
@@ -146,17 +199,33 @@ Features related to the user's profile page.
 
 Covers Login, Sign-Up, sending and confirming verification codes, and the confirmation page.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/LoginAD.jpeg" alt="">
+</p>
+
 #### 3.4.2.2. Notifications Management
 
 Design and functionality of the notifications page.
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/NotificationsAD.jpeg" alt="">
+</p>
 
 #### 3.4.2.3. Search and Profile Navigation
 
 Covers the search page, search result page, and basic profile navigation.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/DiscoverPageAD.jpeg" alt="">
+</p>
+
 #### 3.4.2.4. Home and Profile Interaction
 
-Covers the home page, selected item view on the home page, and basic profile navigation
+Covers the home page, selected item view on the home page, and basic profile navigation.
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/HomePageAD.png" alt="">
+</p>
 
 #### 3.4.2.5. Creative Content Generation
 
@@ -164,19 +233,39 @@ Features related to generating artwork and storytelling, including the artwork r
 
 **Diagram 1**
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/GenerateArtworkAD.jpeg" alt="">
+</p>
+
 **Diagram 2**
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/StoryPageAD.jpeg" alt="">
+</p>
 
 #### 3.4.2.6. Challenges and Achievements
 
 Design and functionality of the challenge page and the achievements page.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ChallengePageAD.png" alt="">
+</p>
+
 #### 3.4.2.7. User Settings and Navigation
 
 Covers the hamburger menu, settings page, and changes password functionality.
 
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/HamburgerMenuAD.png" alt="">
+</p>
+
 #### 3.4.2.8. Personal Profile Management
 
 Features related to the user's profile page.
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/ProfilePageAD.jpeg" alt="">
+</p>
 
 # 4\. User Interface Design
 
