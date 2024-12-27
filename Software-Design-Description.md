@@ -271,14 +271,38 @@ Features related to the user's profile page.
 
 In this section we have provided the screenshots of our application user interface. An interactive form could be found here: [https://www.figma.com/proto/bNAy2sTH5T2GsjlaQSplI7/Free-AI-Art-Generator-App-(Community)?node-id=2250-1851&p=f&t=7XOqqQxlv1CI3VyM-0&scaling=min-zoom&content-scaling=fixed&page-id=2250%3A957&starting-point-node-id=2250%3A1851&show-proto-sidebar=1](https://www.figma.com/proto/bNAy2sTH5T2GsjlaQSplI7/Free-AI-Art-Generator-App-%28Community%29?node-id=2250-1851&p=f&t=7XOqqQxlv1CI3VyM-0&scaling=min-zoom&content-scaling=fixed&page-id=2250%3A957&starting-point-node-id=2250%3A1851&show-proto-sidebar=1)
 
-_Figure 1 - Login Page_
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/FigmaLoginPage.png" alt="">
+</p>
 
-_Figure 2 - Home and Generate Artwork Pages_
+<p align="center"><em>Figure 1 - Login Page</em></p>
 
-_Figure 3 - Search and Profile Pages_
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/FigmaHomePage.png" alt="">
+</p>
 
-_Figure 4 - Challenges & Achievements and Hamburger Pages_
+<p align="center"><em>Figure 2 - Home and Generate Artwork Pages</em></p>
 
-_Figure 5 - Settings and Change Password Pages_
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/FigmaSearchPage.png" alt="">
+</p>
 
-_Figure 6 - Notifications Page_
+<p align="center"><em>Figure 3 - Search and Profile Pages</em></p>
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/FigmaChallengesPage.png" alt="">
+</p>
+
+<p align="center"><em>Figure 4 - Challenges & Achievements and Hamburger Pages</em></p>
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/FigmaSettingsPage.png" alt="">
+</p>
+
+<p align="center"><em>Figure 5 - Settings and Change Password Pages</em></p>
+
+<p align="center">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/SDD%20Screenshots/FigmaNotificationPage.png" alt="">
+</p>
+
+<p align="center"><em>Figure 6 - Notifications Page</em></p>
