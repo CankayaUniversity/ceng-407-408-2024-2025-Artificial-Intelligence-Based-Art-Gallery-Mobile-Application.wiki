@@ -1,30 +1,30 @@
 Table of Contents
 
-[1\. Introduction 3](#_Toc186217711)
+[1\. Introduction](#_Toc186219570)
 
-[1.1 Purpose 3](#_Toc186217712)
+[1.1 Purpose](#_Toc186219571)
 
-[1.2 Scope 3](#_Toc186217713)
+[1.2 Scope](#_Toc186219572)
 
-[1.3 Overview of the Document 4](#_Toc186217714)
+[1.3 Overview of the Document](#_Toc186219573)
 
-[2\. System Overview 4](#_Toc186217715)
+[2\. System Overview](#_Toc186219574)
 
-[3\. System Architecture 6](#_Toc186217716)
+[3\. System Architecture](#_Toc186219575)
 
-[3.1 Architecture Diagram 6](#_Toc186217717)
+[3.1 Architecture Diagram](#_Toc186219576)
 
-[3.2 Class Diagram 7](#_Toc186217718)
+[3.2 Class Diagram](#_Toc186219577)
 
-[3.3 ER Diagram 8](#_Toc186217719)
+[3.3 ER Diagram](#_Toc186219578)
 
-[3.4 System Modeling 8](#_Toc186217720)
+[3.4 System Modeling](#_Toc186219579)
 
-[3.4.1 Sequence Diagram 8](#_Toc186217721)
+[3.4.1 Sequence Diagram](#_Toc186219580)
 
-[3.4.2 Activity Diagram 22](#_Toc186217722)
+[3.4.2 Activity Diagram](#_Toc186219581)
 
-[4\. User Interface Design 31](#_Toc186217723)
+[4\. User Interface Design](#_Toc186219582)
 
 # 1\. Introduction
 
@@ -104,8 +104,9 @@ Our project follows the MVVM (Model-View-ViewModel) architectural pattern, ensur
 
 Covers Login, Sign-Up, sending and confirming verification codes, and the confirmation page.
 
-1. Diagram 1
-2. Diagram 2
+**Diagram 1**
+
+**Diagram 2**
 
 #### 3.4.1.2. Notifications Management
 
@@ -115,16 +116,6 @@ Design and functionality of the notifications page.
 
 Covers the search page, search result page, and basic profile navigation.
 
-###
-
-###
-
-###
-
-###
-
-###
-
 #### 3.4.1.4. Home and Profile Interaction
 
 Covers the home page, selected item view on the home page, and basic profile navigation
@@ -133,8 +124,9 @@ Covers the home page, selected item view on the home page, and basic profile nav
 
 Features related to generating artwork and storytelling, including the artwork result page.
 
-1. Diagram 1
-2. Diagram 2
+**Diagram 1**
+
+**Diagram 2**
 
 #### 3.4.1.6. Challenges and Achievements
 
@@ -143,8 +135,6 @@ Design and functionality of the challenge page and the achievements page.
 #### 3.4.1.7. User Settings and Navigation
 
 Covers the hamburger menu, settings page, and changes password functionality.
-
-##
 
 #### 3.4.1.8. Personal Profile Management
 
@@ -164,8 +154,6 @@ Design and functionality of the notifications page.
 
 Covers the search page, search result page, and basic profile navigation.
 
-##
-
 #### 3.4.2.4. Home and Profile Interaction
 
 Covers the home page, selected item view on the home page, and basic profile navigation
@@ -174,10 +162,9 @@ Covers the home page, selected item view on the home page, and basic profile nav
 
 Features related to generating artwork and storytelling, including the artwork result page.
 
-1. Diagram 1
-2. Diagram 2
+**Diagram 1**
 
-##
+**Diagram 2**
 
 #### 3.4.2.6. Challenges and Achievements
 
@@ -195,14 +182,14 @@ Features related to the user's profile page.
 
 In this section we have provided the screenshots of our application user interface. An interactive form could be found here: [https://www.figma.com/proto/bNAy2sTH5T2GsjlaQSplI7/Free-AI-Art-Generator-App-(Community)?node-id=2250-1851&p=f&t=7XOqqQxlv1CI3VyM-0&scaling=min-zoom&content-scaling=fixed&page-id=2250%3A957&starting-point-node-id=2250%3A1851&show-proto-sidebar=1](https://www.figma.com/proto/bNAy2sTH5T2GsjlaQSplI7/Free-AI-Art-Generator-App-%28Community%29?node-id=2250-1851&p=f&t=7XOqqQxlv1CI3VyM-0&scaling=min-zoom&content-scaling=fixed&page-id=2250%3A957&starting-point-node-id=2250%3A1851&show-proto-sidebar=1)
 
-Figure 1 - Login Page
+_Figure 1 - Login Page_
 
-Figure 2 - Home and Generate Artwork Pages
+_Figure 2 - Home and Generate Artwork Pages_
 
-Figure 3 - Search and Profile Pages
+_Figure 3 - Search and Profile Pages_
 
-Figure 4 - Challenges & Achievements and Hamburger Pages
+_Figure 4 - Challenges & Achievements and Hamburger Pages_
 
-Figure 5 - Settings and Change Password Pages
+_Figure 5 - Settings and Change Password Pages_
 
-Figure 6 - Notifications Page
+_Figure 6 - Notifications Page_
