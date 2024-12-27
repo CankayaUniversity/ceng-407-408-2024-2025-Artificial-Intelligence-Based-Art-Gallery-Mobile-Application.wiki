@@ -16,4 +16,5 @@ Welcome to the ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-
 
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Literature-Review)
 - [Software Requirement (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Requirements-Specification)
+- [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Design-Description)
 - [Project Web Page](https://mindsart2.wixsite.com/my-site-6)
