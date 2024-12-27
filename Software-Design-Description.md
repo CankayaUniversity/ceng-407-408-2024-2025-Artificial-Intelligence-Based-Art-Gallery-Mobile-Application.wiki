@@ -40,12 +40,14 @@
 # 1\. Introduction
 
 ## 1.1 Purpose
-
+<p align="justify">
 This Software Design Document (SDD) describes the architecture and system design of a mobile application designed to empower users to create artistic content using artificial intelligence (AI). The application transforms user-provided prompts into visually compelling images and accompanying narratives. This document is intended for stakeholders, including project managers, developers, and potential investors, to outline the technical approach, design decisions, and system functionality. By fostering a clear understanding of the application's structure and features, this document serves as a guide for successful implementation and future enhancements.
+</p>
 
 ## 1.2 Scope
-
+<p align="justify">
 The mobile application leverages advanced AI models to enable users to generate unique images and associated stories based on user-provided textual prompts. Additionally, the application integrates social media functionalities, allowing users to follow others, view, like, and comment on artworks. To foster engagement, it offers in-app challenges that encourage creativity and community interaction.
+</p>
 
 The primary goals of the project are to:
 
@@ -62,7 +64,9 @@ This project aims to provide a unique blend of artistic empowerment and social c
 
 ## 1.3 Overview of the Document
 
+<p align="justify">
 This document provides a comprehensive design overview for the software system being developed. It outlines the architecture, design components, and user interface aspects to ensure clarity and alignment among all stakeholders. The document is structured as follows:
+</p>
 
 - **System Overview:** Provides a high-level description of the system, including its objectives and functionality.
 - **Architecture and Design:** Includes detailed diagrams for architecture, classes, and entity relationships (ER). This section defines how the system components interact with each other and with external systems.
@@ -75,8 +79,9 @@ This document provides a comprehensive design overview for the software system b
 This document serves as a blueprint for the development process, guiding the implementation, testing, and future scalability of the system.
 
 # 2\. System Overview
-
+<p align="justify">
 The proposed mobile application is a comprehensive platform designed to merge artistic creativity with social connectivity. By utilizing advanced artificial intelligence (AI) models, the system enables users to generate high-quality images and accompanying narratives based on textual prompts. This innovative functionality forms the core of the application, providing an accessible medium for users to explore and express their creativity.
+</p>
 
 **General Functionality:**
 
@@ -91,11 +96,17 @@ The application integrates key features to provide a seamless and engaging user 
 
 **Context and Background**
 
+<p align="justify">
 The development of this application is driven by the vision of transforming simple image generation into the creation of true art. While other applications focus solely on generating images, this platform elevates the creative process by also generating a narrative for each image, thus turning the output into a complete work of art.
+</p>
 
+<p align="justify">
 The integration of both visual and textual elements sets this project apart from competitors, offering a unique value proposition: the ability to create both an image and a story from a single prompt. This dual-generation approach allows users to craft more meaningful and expressive art, bridging the gap between visual and literary creativity.
+</p>
 
+<p align="justify">
 The application also emphasizes sharing and community interaction. Users can share their artworks, receive feedback, and engage in discussions about the narratives behind each piece. This fosters a collaborative environment where users can appreciate and critique each other's creations. By combining AI-driven imagery, narrative creation, and social features, the app connects users and inspires creativity.
+</p>
 
 # 3\. System Architecture
 
