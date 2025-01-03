@@ -89,7 +89,7 @@ Regarding technological choices, most applications remain opaque about their spe
 </p>
 
 <p align="justify">
-In the second part of our applications analysis, we have examined many of the existing web applications like Bing Image Creator, DreamStudio, Canva etc. (the full list of examined web applications could be found in the Figure 2) As it could be seen from the Figure 3, most of the web applications are also using a type of Stable Diffusion model, as it was the case with most of the mobile applications.
+In the second part of our applications analysis, we have examined many of the existing web applications like Bing Image Creator, DreamStudio, Canva etc. (the full list of examined web applications could be found in the Figure 3) As it could be seen from the Figure 4, most of the web applications are also using a type of Stable Diffusion model, as it was the case with most of the mobile applications.
 </p>
 
 <p align="center">
@@ -132,7 +132,7 @@ In the second part of our applications analysis, we have examined many of the ex
 
 
 <p align="justify">
-As a part of our research, we have examined various up-to-date text-to-image models, including FLUX.1, Ideogram 2.0, Imagen 3, DALL-E 3, Midjourney, StyleGAN3, and Stable Diffusion, to decide which model fits our needs the best, to be used on our application. We have extracted some valuable insights that could help us to make our decision, some of the most important ones in a compact form could be observed from the Figure 4, and the detailed comparisons are listed below:
+As a part of our research, we have examined various up-to-date text-to-image models, including FLUX.1, Ideogram 2.0, Imagen 3, DALL-E 3, Midjourney, StyleGAN3, and Stable Diffusion, to decide which model fits our needs the best, to be used on our application. We have extracted some valuable insights that could help us to make our decision, some of the most important ones in a compact form could be observed from the Figure 5, and the detailed comparisons are listed below:
 </p>
 
 <ul>
