@@ -31,3 +31,4 @@ did they produce their artworks in detail. Thanks to the applications user-frien
 - [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Design-Description)
 - [Project Web Page](https://mindsart2.wixsite.com/my-site-6)
 - [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/ProjectReport.pdf)
+- [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/ProjectPresentation.pptx)
