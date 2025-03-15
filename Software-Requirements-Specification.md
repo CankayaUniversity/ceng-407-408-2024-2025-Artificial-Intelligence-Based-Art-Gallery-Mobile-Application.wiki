@@ -227,7 +227,7 @@ When an exception occurs while using the application or when the application nee
 **Specifications:**
 
 - **Minimum Client Device Requirements:**
-  - **Operating System:** Android 8.0 or later.
+  - **Operating System:** Android 7.0 or later.
   - **Processor:** Quad-core CPU with a clock speed of 1.4 GHz or higher.
   - **Memory:** At least 4GB of RAM.
   - **Storage:** Minimum of 16GB available storage.
@@ -248,9 +248,7 @@ When an exception occurs while using the application or when the application nee
 **Memory and Storage:**
 
 - Large-scale memory configurations for handling concurrent user requests.
-- Distributed storage systems (e.g., SSD-based storage or object storage like Amazon S3, DynamoDB or MongoDB) for storing user prompts, generated images, and stories.
-
-**Scaling:** Dynamic resource allocation may be developed using containerized platforms (e.g., Docker, Kubernetes) to scale services based on demand.
+- Distributed storage systems (e.g., Firebase Storage, Firebase Firestore, Firebase Authentication) for storing user prompts, generated images, and stories.
 
 **Ports and Connectors:**
 
@@ -266,11 +264,11 @@ When an exception occurs while using the application or when the application nee
 
 **Operating Systems:** This application supports devices having Android Operating Systems with version 7.0 or higher.
 
-**Third-party Services:** The application integrates with external services like Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP) for generating images using Artificial Intelligence. Furthermore, the application uses Firebase Services (Firebase Firestore, Firebase Storage, Firebase Realtime Database, and Firebase Authentication) for storing data. The application uses services such as OneSignal or Firebase Cloud Messaging (FCM) for comments, likes, and updates. The application uses Auth0 or Okta for Authentication and Authorization.
+**Third-party Services:** The application integrates with external services like Microsoft Azure, Google Cloud Platform (GCP) for generating images using Artificial Intelligence. Furthermore, the application uses Firebase Services (Firebase Firestore, Firebase Storage, Firebase Realtime Database, and Firebase Authentication) for storing data. The application uses services such as OneSignal or Firebase Cloud Messaging (FCM) for comments, likes, and updates.
 
 **Databases:** The application uses Firebase Realtime Database with NoSQL data model or SQL databases such as Amazon RDS, Google Cloud SQL, and PostgreSQL.
 
-**Libraries and Frameworks:** For Text to image generation with AI and cloud computing tasks, the application uses AWS SDK for Kotlin, Hugging Face Transformers, Retrofit or OkHttp. The application includes Jetpack Libraries (user Interface (UI) design), or Coil. In Authentication, Firebase Authentication or Auth0 Kotlin SDK are used by the application.
+**Libraries and Frameworks:** For Text to image generation with AI and cloud computing tasks, the application uses AWS SDK for Kotlin, Hugging Face Transformers, Retrofit or OkHttp. In Authentication, Firebase Authentication or Auth0 Kotlin SDK are used by the application.
 
 ### 3.1.4 Communication Interfaces
 
