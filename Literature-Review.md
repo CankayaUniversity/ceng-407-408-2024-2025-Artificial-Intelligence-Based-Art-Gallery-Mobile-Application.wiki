@@ -29,7 +29,7 @@ Artificial Intelligence (AI) image generators is a concept of artificial neural 
 </p>
 
 <p align="justify">
-The aim of this project is to develop an AI-powered mobile application that enables users to generate visual images through natural language processing and generative modeling techniques. This app, to be developed with Kotlin or Flutter, will use text prompts to produce an artwork in the specified style and generate a story that complements the artwork. Additionally, it will allow users to share their creations with others. The storage and generation of user data and artwork will be managed through cloud-based services like AWS or Azure. Through the platform, users can create their own virtual galleries, showcase their artwork, and interact with other artists.
+The aim of this project is to develop an AI-powered mobile application that enables users to generate visual images through natural language processing and generative modeling techniques. This app, to be developed with Kotlin or Flutter, will use text prompts to produce an artwork in the specified style and generate a story that complements the artwork. Additionally, it will allow users to share their creations with others. The storage and generation of user data and artwork will be managed through cloud-based services like Google Cloud or Azure. Through the platform, users can create their own virtual galleries, showcase their artwork, and interact with other artists.
 </p>
 
 <p align="justify">
@@ -190,7 +190,7 @@ In this section, we have added the things that could differentiate our potential
 
 <ul>
   <li><p align="justify">In addition to creating an image as a result of the entered prompt, it would also be possible to create a story about the image.</p></li>
-  <li><p align="justify">Detailed social media features that enable interaction between users, such as adding friends, following, likes, comments, creating groups, and participating in groups.</p></li>
+  <li><p align="justify">Detailed social media features that enable interaction between users, such as adding friends, following, likes, comments.</p></li>
   <li><p align="justify">Gamification features such as daily challenges, achievements, leaderboard based on likes, weekly-monthly best.</p></li>
   <li><p align="justify">If we would choose the Stable Diffusion or another modifiable model as our base model, we are planning to fine-tune the base model to get better results.</p></li>
   <li><p align="justify">Since we will be developing an Android application, we are considering using Android Studio as the development environment and Kotlin, which is Google's preferred language for Android app development, as the development language.</p></li>
