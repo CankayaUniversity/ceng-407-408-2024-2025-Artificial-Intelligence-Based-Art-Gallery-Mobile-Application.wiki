@@ -25,7 +25,7 @@ did they produce their artworks in detail. Thanks to the applications user-frien
 # Contents
 
 - [Project Work Plan 407](https://docs.google.com/spreadsheets/d/1HOmoBnuDEB8gXhoN0MJ2JNrUpbcGAdlV/edit?usp=sharing&ouid=115770639323385028026&rtpof=true&sd=true)
-
+- [Project Work Plan 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/Work_Plan408.xlsx)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Literature-Review)
 - [Software Requirement (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Requirements-Specification)
 - [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Design-Description)
