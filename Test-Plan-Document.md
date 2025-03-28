@@ -1412,6 +1412,68 @@ Test Plan Document
 
 </div>
 
+### GUI.IMG.VW.01
+
+| **Field**              | **Details**                                                                                 |
+|-------------------------|-------------------------------------------------------------------------------------------|
+| **TC_ID**              | GUI.IMG.VW.01                                                                             |
+| **Purpose**            | Shows the generated image picture                                                         |
+| **Requirements**       | R28                                                                                       |
+| **Priority**           | Medium                                                                                    |
+| **Estimated Time Needed** | 30 seconds                                                                            |
+| **Dependency**         | The users must be successfully logged in to their accounts. <br> Test case GUI.GEN.IMG.BTN must be passed with a meaningful image prompt. |
+| **Setup**              | Collect the image prompt, negative prompt, style choice, and switch status                |
+| **Procedure**          |  [A01] Go to story result page. <br>  [V01] Observe that after the loading bar, in the result creation page, the generated image is shown. |
+| **Cleanup**            | None                                                                                      |
+
+
+
+### GUI.IMG.VW.02
+
+| **Field**              | **Details**                                                                                 |
+|-------------------------|-------------------------------------------------------------------------------------------|
+| **TC_ID**              | GUI.IMG.VW.02                                                                             |
+| **Purpose**            | Doesn’t show the generated image picture                                                  |
+| **Requirements**       | R28                                                                                       |
+| **Priority**           | Medium                                                                                    |
+| **Estimated Time Needed** | 30 seconds                                                                            |
+| **Dependency**         | The users must be successfully logged in to their accounts. <br> Test case GUI.GEN.IMG.BTN must be passed with a meaningless image prompt. |
+| **Setup**              | Collect the image prompt, negative prompt, style choice, and switch status                |
+| **Procedure**          |  [A01] Go to story result page. <br>  [V01] Observe that after the loading bar, in the result creation page, an error image is shown. |
+| **Cleanup**            | None                                                                                      |
+
+
+
+### GUI.DL.IMG.BTN
+
+| **Field**              | **Details**                                                                                 |
+|-------------------------|-------------------------------------------------------------------------------------------|
+| **TC_ID**              | GUI.DL.IMG.BTN                                                                            |
+| **Purpose**            | Download the image shown in Image View to local storage                                   |
+| **Requirements**       | R30                                                                                       |
+| **Priority**           | Low                                                                                       |
+| **Estimated Time Needed** | 5 seconds                                                                             |
+| **Dependency**         | The users must be successfully logged in to their accounts. <br> Test case GUI.GEN.IMG.BTN must be passed. |
+| **Setup**              | Upload the DALLE API result to the application                                            |
+| **Procedure**          |  [A01] Go to story result page. <br>  [A02] Click the download button. <br>  [V01] Observe that there will be a notification message indicating that the image was downloaded. |
+| **Cleanup**            | None                                                                                      |
+
+
+
+### GUI.STRY.CNT.TW.01
+
+| **Field**              | **Details**                                                                                 |
+|-------------------------|-------------------------------------------------------------------------------------------|
+| **TC_ID**              | GUI.STRY.CNT.TW.01                                                                        |
+| **Purpose**            | Shows the generated image story                                                           |
+| **Requirements**       | R29                                                                                       |
+| **Priority**           | High                                                                                      |
+| **Estimated Time Needed** | 40 seconds                                                                            |
+| **Dependency**         | The users must be successfully logged in to their accounts. <br> Test cases GUI.GEN.IMG.BTN and GUI.STRY.SWT.01 must be passed. |
+| **Setup**              | Upload the DALLE API result to the application                                            |
+| **Procedure**          | [A01] Go to story result page. <br> [V01] Observe that there will be a story about the image. |
+| **Cleanup**            | None                                                                                      |
+
 
 # BURADA 74 DEN İTİBAREN SİLİN BURAYI
 
