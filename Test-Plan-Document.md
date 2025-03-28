@@ -85,6 +85,9 @@ The database features, including Firebase and its related tools, will not be exp
 <div align="center" ><i>Authentication usage limits for Spark Plan resource: https://firebase.google.com/pricing  </i></div>
 
 
+<br>
+<br>
+
 ### 3.2 Artificial Intelligence (AI) 
 The features related to image and story generation will not be explicitly tested.  
 
@@ -132,6 +135,7 @@ To consider the testing phase as successful, the following conditions should be 
 
 - <i>https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Design-Description </i> 
 
+---
 
 ## 6. TEST DESIGN SPECIFICATIONS
 ### 6.1 Graphical User Interface (GUI)
