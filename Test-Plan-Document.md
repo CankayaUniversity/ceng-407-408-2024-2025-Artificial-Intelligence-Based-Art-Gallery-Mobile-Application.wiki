@@ -1,22 +1,32 @@
-Test Plan Document
+# Table of Contents
 
-| Section | Subsection | Wiki Page Link |
-|---------|------------|----------------|
-| 1. Introduction | 1.1 Version Control | [[Version Control]] |
-| | 1.2 Overview | [[Overview]] |
-| | 1.3 Scope | [[Scope]] |
-| | 1.4 Terminology | [[Terminology]] |
-| 2. Features to Be Tested | 2.1 Graphical User Interface (GUI) | [[GUI Testing]] |
-| 3. Features Not to Be Tested | 3.1 Database (DB) | [[Database Exclusions]] |
-| | 3.2 Artificial Intelligence (AI) | [[AI Exclusions]] |
-| 4. Item Pass/Fail Criteria | 4.1 Exit Criteria | [[Exit Criteria]] |
-| 5. References | - | [[References]] |
-| 6. Test Design Specifications | 6.1 Graphical User Interface (GUI) | [[GUI Test Specifications]] |
-| 7. Detailed Test Cases | 7.1 GUI | [[Detailed GUI Test Cases]] |
+1. [INTRODUCTION](#1-INTRODUCTION)  
+   1.1 [Version Control](#11-version-control)  
+   1.2 [Overview](#12-overview)  
+   1.3 [Scope](#13-scope)  
+   1.4 [Terminology](#14-terminology)  
+
+2. [FEATURES TO BE TESTED](#2-features-to-be-tested)  
+   2.1 [Graphical User Interface (GUI)](#21-graphical-user-interface-gui)  
+
+3. [FEATURES NOT TO BE TESTED](#3-features-not-to-be-tested)  
+   3.1 [Database (DB)](#31-database-db)  
+   3.2 [Artificial Intelligence (AI)](#32-artificial-intelligence-ai)  
+
+4. [ITEM PASS/FAIL CRITERIA](#4-item-passfail-criteria)  
+   4.1 [Exit Criteria](#41-exit-criteria)  
+
+5. [REFERENCES](#references)  
+
+6. [TEST DESIGN SPECIFICATIONS](#6-test-design-specifications)  
+   6.1 [Graphical User Interface (GUI)](#61-graphical-user-interface-gui-1)  
+
+7. [Detailed Test Cases](#7-detailed-test-cases)  
+   7.1 [GUI](#71-gui) 
 
 ---
 
-## 1. INTRODUCTION  
+## 1. INTRODUCTION
 
 ### 1.1 Version Control  
 | **Version No** | **Description of Changes** | **Date**         |
@@ -1867,9 +1877,6 @@ The user must enter an image prompt  |
 | **Setup**              | Upload the DALLE API result to the application                                            |
 | **Procedure**          | [A01] Go to story result page. <br> [V01] Observe that there will be a story about the image. |
 | **Cleanup**            | -                                                                                      |
-
-
-# BURADA 74 DEN İTİBAREN SİLİN BURAYI
 
 ### GUI.STRY.CNT.TW.02
 
