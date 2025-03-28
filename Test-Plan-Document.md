@@ -1,5 +1,105 @@
 Test Plan Document
 
+### Test Cases 
+
+<div align="center">
+
+| TC ID | Requirements | Priority | Scenario Description |
+| --- | --- | --- | --- |
+| GUI.LG.01 | R1 | H | The previously registered user logs into the application by entering the correct and valid email and password. |
+| GUI.LG.02 | R1 | H | The previously registered user logs into the application by entering the correct and valid email and incorrect or invalid password. |
+| GUI.LG.03 | R1 | H | The previously registered user logs into the application by entering the incorrect or invalid email and correct and valid password. |
+| GUI.LG.04 | R1 | H | The unregistered user tries to log in to the application by filling in the required fields. |
+| GUI.FP.01 | R2 | M | Enter an email signed up in the application. |
+| GUI.FP.02 | R2 | M | Enter an email that is not signed up in the app. |
+| GUI.SU.01 | R3 | H | Enter a valid email and invalid password (it's not long enough, it's too long, it doesn't contain the different characters it should.) |
+| GUI.SU.02 | R3 | H | Enter a invalid email (not in email format) and valid password. |
+| GUI.SU.03 | R3 | H | Enter username, including capital letters. |
+| GUI.SU.04 | R3 | H | Enter a username that is already signed up with the app. |
+| GUI.LG.01 | R1 | H | The previously registered user logs into the application by entering the correct and valid email and password. |
+| GUI.LG.02 | R1 | H | The previously registered user logs into the application by entering the correct and valid email and incorrect or invalid password. |
+| GUI.LG.03 | R1 | H | The previously registered user logs into the application by entering the incorrect or invalid email and correct and valid password. |
+| GUI.LG.04 | R1 | H | The unregistered user tries to log in to the application by filling in the required fields. |
+| GUI.FP.01 | R2 | M | Enter an email signed up in the application. |
+| GUI.FP.02 | R2 | M | Enter an email that is not signed up in the app. |
+| GUI.SU.01 | R3 | H | Enter a valid email and invalid password (it's not long enough, it's too long, it doesn't contain the different characters it should.) |
+| GUI.SU.02 | R3 | H | Enter a invalid email (not in email format) and valid password. |
+| GUI.SU.03 | R3 | H | Enter username, including capital letters. |
+| GUI.SU.04 | R3 | H | Enter a username that is already signed up with the app. |
+| GUI.SU.05 | R3 | H | Enter an email that is already registered with the app. |
+| GUI.SU.06 | R3 | H | Enter all input fields as valid. |
+| GUI.SU.07 | R3 | H | Password and Confirm Password fields do not match |
+| GUI.LAA.01 | R4 | L | Click on the like button of a post. |
+| GUI.LAA.02 | R4 | L | Click on the like button of a post to remove the like. |
+| GUI.SAA.01 | R5 | L | Click on the share button of a post the action is completed successfully |
+| GUI.SAA.02 | R5 | L | You clicked on the share button of a post and the action was not completed successfully. |
+| GUI.FP.01 | R6 | L | Don't select one of the filter options. |
+| GUI.FP.02 | R6 | L | Select one of the filter options. |
+| GUI.CMT.01 | R7 | H | The user writes a comment without exceeding the character limit and clicks the comment button. |
+| GUI.CMT.02 | R7 | M | If the user tries to make an empty comment, it warns that there will be no empty comments. |
+| GUI.CMT.03 | R7 | M | If the user writes the comment and exits without clicking the button, the comment is not saved. |
+| GUI.CMT.04 | R7 | H | If the user's comment exceeds the 2000-character limit, it gives a warning message. |
+| GUI.UVP.01 | R8 | H | User visits by clicking on the profile picture in the posts |
+| GUI.UVP.02 | R8 | H | User visits by clicking on the search results. |
+| GUI.UVP.03 | R8 | M | If the user's internet connection is interrupted, they will receive an error saying there is no internet connection when they click on the profile picture. |
+| GUI.UVP.04 | R8 | L | If the user's internet connection is interrupted, when the user searches for a place to visit, there will be no results to visit. |
+| GUI.FAU.01 | R9 | H | If the user clicks the follow button once, they follow. |
+| GUI.FAU.02 | R9 | M | If the user clicks the follow button more than once, it changes according to the number of clicks. If the user clicks the follow button evenly, they follow the user. If the user clicks the follow button oddly, they follow the user. |
+| GUI.HPN.01 | R10 | H | The user can go to other pages by clicking on the icons in the bottom and top bars. |
+| GUI.HPN.02 | R10 | H | If the user goes from one page to another and comes back, they will see the refreshed version, not the old version. |
+| GUI.CMPA | R11 | H | The user's status on the assigned achievements is tracked and if they complete one, it appears as completed. |
+| GUI.MOROPT.01 | R12 | H | On this page, the user sees various settings and the sign up section. When he clicks, he sets that setting. |
+| GUI.MOROPT.02 | R12 | M | If the user does not have an internet connection when he clicks on one of these settings or if the change process fails, the setting will not change and he will receive an error message. |
+| GUI.SRCH.PG.01 | R13 | H | The system allows the users to search by username or tag name of the artwork. |
+| GUI.SRCH.PG.02 | R13 | H | The system lets the user enter an input for searching artworks. Database looks for the matching tagnames with input and brings them to the page. |
+| GUI.SRCH.PG.03 | R8, R20 | M | The system lets the user click onto other users' profiles and navigates to their profile pages. |
+| GUI.SRCH.PG.04 | R14 | M | The system lets the user click onto artworks and views artwork in detail. The systems enlarges the artwork and shows the number of likes, comments and who shared the artwork. |
+| GUI.NOT.PG.01 | R15 | M | The system lets the user views the notifications on notification page. |
+| GUI.NOT.PG.02 | R8,13 | L | The system lets the user visit other people's profiles by clicking on their profile images. |
+| GUI.CH.ACH.PG.01 | R17 | H | The system lets the user to observe challenges, and user can see whether or not the challenges are completed. |
+| GUI.CH.ACH.PG.02 | R18 | H | The system lets the user to observe achievements and their current situation whether or not which ones are completed. |
+| GUI.CHNG.PWD.BTN.01 | R25 | M | User can change the password with a valid new password |
+| GUI.CHNG.PWD.BTN.02 | R25 | M | User can't change the password with a not valid new password |
+| GUI.CHNG.THM.BTN | R26 | L | User can switch the existing theme between light or dark modes |
+| GUI.SRCH.ART.BTN.01 | R32 | H | User can search a user account |
+| GUI.OP.01 | R23 | M | The user sees his/her own artworks. |
+| GUI.OP.02 | R20 | M | The system lets the user update his/her profile picture from the device's gallery. |
+| GUI.OP.03 | R20 | M | The system lets the user update his/her profile picture from the device's camera. |
+| GUI.OP.04 | R20 | M | The system lets the user update his/her username. |
+| GUI.FLL | R21 | M | The system lets the user see his/her followers' list. |
+| GUI.FOL | R21 | M | The system lets the user see his/her follows' list. |
+| GUI.SGNO | R24 | M | The user logs out of his/her account. |
+| GUI.CHAL.01 | R19 | L | The system lets the user to see his/her challenge progress. |
+| GUI.CHAL.02 | R19 | L | The system updates the user's challenge progress. |
+| GUI.CHAL.03 | R19 | L | The system periodically updates the current challenges. |
+| GUI.COM | R22 | M | The system lets the user see the comments that are made on a related artwork. |
+| GUI.SRCH.ART.BTN.02 | R32 | H | User can search an artwork |
+| GUI.PRMT.TB.01 | R28 | M | Enter a valid prompt do not exceeds 300 characters |
+| GUI.PRMT.TB.02 | R28 | M | Enter a valid prompt exceeds 300 characters |
+| GUI.PRMT.TB.03 | R28 | M | Do not enter any prompt |
+| GUI.NGT.PRMT.TB.01 | R28 | L | Enter a valid prompt do not exceeds 300 characters |
+| GUI.NGT.PRMT.TB.02 | R28 | L | Enter a valid prompt exceeds 300 characters |
+| GUI.NGT.PRMT.TB.03 | R28 | L | Do not enter any prompt |
+| GUI.PSTL.BTN.01 | R28 | L | Choose any of the style option |
+| GUI.PSTL.BTN.02 | R28 | L | Don't choose any style option |
+| GUI.STRY.SWT.01 | R29 | L | Enable switch to add story |
+| GUI.STRY.SWT.02 | R29 | L | Disable switch to not add story |
+| GUI.GEN.IMG.BTN | R28 | L | Click generate button to create an image and optional a story based on story switch status |
+| GUI.IMG.VW.01 | R28 | M | Shows the generated image picture |
+| GUI.IMG.VW.02 | R28 | M | Don't shows the generated image picture |
+| GUI.DL.IMG.BTN | R30 | L | Download the image showed on Image View |
+| GUI.STRY.CNT.TW.01 | R29 | H | Shows the generated image story |
+| GUI.STRY.CNT.TW.02 | R29 | H | Don't shows the generated image story |
+| GUI.SHR.RB.01 | R28,R29 | M | Shows the artwork to all users |
+| GUI.SHR.RB.02 | R28,R29 | M | Shows the artwork to only followers |
+| GUI.TAG.DSPLY.TW | R28,R29 | L | Shows the artwork unique tag generated by the system |
+| GUI.SHR.BTN | R28,R29 | L | Shares the artwork generated |
+| GUI.SND.BTN | R28,R29,R31 | L | Save the artwork both to the his/her profile page and the firebase. |
+
+</div>
+
+
+
 
 # Detailed Test Cases
 
