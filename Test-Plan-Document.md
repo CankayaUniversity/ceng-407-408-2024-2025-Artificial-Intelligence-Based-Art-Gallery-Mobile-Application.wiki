@@ -1625,6 +1625,187 @@ User can save the generated artwork to her/his profile
 
 </div>
 
+### GUI.PRMT.TB.02 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.PRMT.TB.02  |
+| *Purpose* | Enter a image prompt greater than 300 chracters  |
+| *Requirements* | R28 |
+| *Priority* | Medium. |
+| *Estimated Time Needed* | 1 min |
+| *Dependency* | Loads the style options  |
+| *Setup* | Set current prompt lenght as 0 chracters and max prompt lenght as 300 in promptCounter Label |
+| *Procedure* | [A01] Go to generate artwork page. <br>[A02] Enter a valid prompt contains more than 300 characters.<br>[V01] Observe that the given prompt is stop after 300 characters   |
+| *Cleanup* | - |
+
+</div>
+
+### GUI.PRMT.TB.03 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.PRMT.TB.03 |
+| *Purpose* | Don’t enter any prompt  |
+| *Requirements* | R28 |
+| *Priority* | Medium |
+| *Estimated Time Needed* | 1 min |
+| *Dependency* | The users must be successfully logged in to their accounts.  |
+| *Setup* | Set current prompt lenght as 0 chracters and max prompt lenght as 300 in promptCounter Label  |
+| *Procedure* |[A01] Go to generate artwork page<br>[A01] Go to generate artwork page<br>[V01] Observe that the text box will be empty by indicates please enter a prompt.|
+| *Cleanup* | - |
+
+</div>
+
+### GUI.NGT.PRMT.TB.01 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.NGT.PRMT.TB.01 |
+| *Purpose* | Enter negative image prompt less or equal to 300 characters  |
+| *Requirements* | R28 |
+| *Priority* | Medium |
+| *Estimated Time Needed* | 1 min |
+| *Dependency* | The users must be successfully logged in to their accounts.  |
+| *Setup* | Set current prompt lenght as 0 characters and max prompt lenght as 300 in negativePromptCounter Label |
+| *Procedure* |[A01] Go to generate artwork page. <br>[A02] Enter a valid prompt. <br>[A02] Enter a valid prompt. |
+| *Cleanup* | - |
+
+</div>
+
+### GUI.NGT.PRMT.TB.02 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.NGT.PRMT.TB.02 |
+| *Purpose* | Enter negative image prompt less or equal to 300 characters  |
+| *Requirements* | R28 |
+| *Priority* | Medium |
+| *Estimated Time Needed* | 1 min |
+| *Dependency* | The users must be successfully logged in to their accounts.  |
+| *Setup* | Set current prompt lenght as 0 characters and max prompt lenght as 300 in negativePromptCounter Label |
+| *Procedure* | [A01] Enter a valid prompt. <br>[A02] Enter a valid prompt contains more than 300 characters.<br>[V01] Observe that the given prompt is stop after 300 characters 
+| *Cleanup* | - |
+
+</div>
+
+### GUI.NGT.PRMT.TB.03 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.NGT.PRMT.TB.03 |
+| *Purpose* | Don’t enter any negative prompt  |
+| *Requirements* | R28 |
+| *Priority* | Low |
+| *Estimated Time Needed* | 1 min |
+| *Dependency* | Set current prompt lenght as 0 chracters and max prompt lenght as 300 in negativePromptCounter Label|
+| *Setup* | - |
+| *Procedure* | [A01] Go to generate artwork page.  <br>[A01] Go to generate artwork page. <br>[V01] Observe that the text box will be empty by indicates please enter a prompt.   
+| *Cleanup* | - |
+
+</div>
+
+### GUI.PSTL.BTN.01 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.PSTL.BTN.01 |
+| *Purpose* | Choose a style option |
+| *Requirements* | R28 |
+| *Priority* | Low |
+| *Estimated Time Needed* | 5 seconds |
+| *Dependency* | |
+| *Setup* | The users must be successfully logged in to their accounts.   |
+| *Procedure* | [A01] Go to generate artwork page.   <br>[A02] Choose a style option. <br>A02] Choose a style option.   
+| *Cleanup* | - |
+
+</div>
+
+### GUI.PSTL.BTN.02 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.PSTL.BTN.02 |
+| *Purpose* | Choose a style options |
+| *Requirements* | R28 |
+| *Priority* | High |
+| *Estimated Time Needed* | 2 seconds |
+| *Dependency* | The users must be successfully logged in to their accounts.  |
+| *Setup* | Loads the style options  |
+| *Procedure* |[A01] Go to generate artwork page. <br>[A02] Don’t choose a style option. <br>[V01] Observe that all the style options remain as same color. |
+| *Cleanup* | - |
+
+</div>
+
+### GUI.STRY.SWT.01 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.STRY.SWT.01 |
+| *Purpose* | Enable add story switch  |
+| *Requirements* | R29 |
+| *Priority* | High |
+| *Estimated Time Needed* | 5 seconds |
+| *Dependency* | The users must be successfully logged in to their accounts.  |
+| *Setup* | Load the switch option as diasble  |
+| *Procedure* | [A01] The user clicks on one of the icons in the top and bottom bars.<br>[V01] The user is successfully redirected to the page related to the icon. |
+| *Cleanup* | - |
+
+</div>
+
+### GUI.STRY.SWT.02 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.STRY.SWT.02  |
+| *Purpose* | Disable add story switch  |
+| *Requirements* | R29  |
+| *Priority* | High |
+| *Estimated Time Needed* | 5 seconds |
+| *Dependency* | The users must be successfully logged in to their accounts. |
+| *Setup* | Load the switch option as diasble  |
+| *Procedure* |[A01] Go to generate artwork page.<br>[A02] Enable the add story switch. <br>[V01] Observe that the switch’s color changes. |
+| *Cleanup* | - |
+
+</div>
+
+### GUI.GEN.IMG.BTN 
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| *TC_ID* | GUI.GEN.IMG.BTN  |
+| *Purpose* | Generate image and optional story |
+| *Requirements* | R28, R29 |
+| *Priority* | High |
+| *Estimated Time Needed* | 1 seconds |
+| *Dependency* | The users must be successfully logged in to their accounts. 
+The user must enter an image prompt  |
+| *Setup* | Collect the image prompt, negative prompt, style choose, and switch status  |
+| *Procedure* |[A01] Go to generate artwork page. <br>[A02] Enter image prompt .<br>[A03] Enter negative prompt     (Optional) <br>[A04] Choose style option (Optional) <br>[A05] Enable add story switch  (Optional)<br>[A06] Click generate button. <br>[V01] Observe that the loading creation bar and switch the page to result creation page.  |
+| *Cleanup* | - |
+
+</div>
+
 ### GUI.IMG.VW.01
 
 | **Field**              | **Details**                                                                                 |
