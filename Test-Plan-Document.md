@@ -1206,3 +1206,93 @@ Test Plan Document
 | **Cleanup** | - |
 
 </div>
+
+### GUI.SRCH.ART.BTN.02
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| **TC_ID** | GUI.SRCH.ART.BTN.02 |
+| **Purpose** | Search an artwork |
+| **Requirements** | R32 |
+| **Priority** | High |
+| **Estimated Time Needed** | 10 seconds |
+| **Dependency** | The users must be successfully logged in to their accounts. |
+| **Setup** | Enter an artwork's name |
+| **Procedure** | [A01] Go to discovery page.<br>[A02] Write an artwork tag.<br>[A03] Click the search bar or wait 5-10 seconds<br>[V01] Observe that there is an artwork image. |
+| **Cleanup** | - |
+
+</div>
+
+### GUI.CHNG.PWD.BTN.01
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| **TC_ID** | GUI.CHNG.PWD.BTN.01 |
+| **Purpose** | Set a new password |
+| **Requirements** | R25 |
+| **Priority** | Medium |
+| **Estimated Time Needed** | 30 seconds |
+| **Dependency** | The users must be successfully logged in to their accounts. |
+| **Setup** | Enter a not valid prompt which not contains at least 8 characters that contains at least one number, a special character and a big character. |
+| **Procedure** | [A01] Go to settings page.<br>[A02] Go to change password page.<br>[A03] Write a new valid password<br>[A04] Confirm the new password<br>[A05] Click the change password button<br>[V01] Observe that there is a success message. |
+| **Cleanup** | Direct to the home page |
+
+</div>
+
+### GUI.CHNG.PWD.BTN.02
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| **TC_ID** | GUI.CHNG.PWD.BTN.02 |
+| **Purpose** | Set a new password |
+| **Requirements** | R25 |
+| **Priority** | Medium |
+| **Estimated Time Needed** | 30 seconds |
+| **Dependency** | The users must be successfully logged in to their accounts. |
+| **Setup** | Enter a not valid prompt which not contains at least 8 characters that contains at least one number, a special character and a big character. |
+| **Procedure** | [A01] Go to settings page.<br>[A02] Go to change password page.<br>[A03] Write a new valid password<br>[A04] Confirm the new password<br>[A05] Click the change password button<br>[V01] Observe that there is an error message due to the invalid password enter. |
+| **Cleanup** | Clean the text boxes |
+
+</div>
+
+### GUI.CHNG.THM.BTN
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| **TC_ID** | GUI.CHNG.THM.BTN |
+| **Purpose** | Switch app theme |
+| **Requirements** | R26 |
+| **Priority** | Low |
+| **Estimated Time Needed** | 20 seconds |
+| **Dependency** | The users must be successfully logged in to their accounts. |
+| **Setup** | - |
+| **Procedure** | [A01] Go to settings page.<br>[A02] Click the change theme button<br>[V01] Observe that the current theme changed. |
+| **Cleanup** | - |
+
+</div>
+
+### GUI.PRMT.TB.01
+
+<div align="center">
+
+| Field | Details |
+|:-----:|:--------|
+| **TC_ID** | GUI.PRMT.TB.01 |
+| **Purpose** | Enter image prompt less or equal to 300 characters |
+| **Requirements** | R28 |
+| **Priority** | Medium |
+| **Estimated Time Needed** | 1 minute |
+| **Dependency** | The users must be successfully logged in to their accounts. |
+| **Setup** | Set current prompt length as 0 characters and max prompt length as 300 in promptCounter Label |
+| **Procedure** | [A01] Go to generate artwork page.<br>[A02] Enter a valid prompt.<br>[V01] Observe that the given prompt is shows in the textbox panel |
+| **Cleanup** | - |
+
+</div>
