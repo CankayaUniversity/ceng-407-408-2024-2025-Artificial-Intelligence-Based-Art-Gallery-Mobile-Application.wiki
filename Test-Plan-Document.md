@@ -14,6 +14,215 @@ Test Plan Document
 | 6. Test Design Specifications | 6.1 Graphical User Interface (GUI) | [[GUI Test Specifications]] |
 | 7. Detailed Test Cases | 7.1 GUI | [[Detailed GUI Test Cases]] |
 
+---
+
+## 1. INTRODUCTION  
+
+### 1.1 Version Control  
+| **Version No** | **Description of Changes** | **Date**         |
+|-----------------|----------------------------|------------------|
+| 1.0             | First Version              | March 28, 2025  |
+
+
+### 1.2 Overview
+This document will be used to test the core functionalities of the application, mainly artificial intelligence (AI), database (DB), and graphical user interface (GUI) related functionalities. 
+
+### 1.3 Overview
+This document consists of terminology, features to be tested, features not to be tested, item pass / fail criteria, and detailed test case descriptions in various formats. 
+
+### 1.4 Terminology
+
+| **Acronym** | **Definition** 
+|-----------------|----------------------------
+| AI           |Artificial Intelligence (AI) is a technology that allows computers and machines to replicate human intelligence.    
+| DB           |A database (DB) is a systematically organized collection of data stored electronically, which can include text, numbers, images, videos, and various other file types.  
+| GUI           |Graphical User Interface (GUI) is an interface that allows users to interact with electronic devices such as computers, laptops, tablets, and smartphones using graphical elements as per their requirements. 
+| Firebase           |Firebase is a set of services that help users to create backend components of an application like user authentication, data storage, sending notifications, serverless functions etc. 
+| RPM           |Request per minutes 
+| N/A           |Not applicable 
+| TPM           |Token per minutes 
+
+
+---
+
+## 2. FEATURES TO BE TESTED 
+This section lists and gives a brief description of all the major features to be tested. The major features are inspected individually in the following subsections. 
+
+### 2.1 Graphical User Interface (GUI) 
+In this project's test plan, we tested the GUI by examining individual objects such as buttons and text views. Each test case outlines its purpose, related SRS requirements, priority, estimated time, dependencies, and steps for setup, procedure, and cleanup to ensure comprehensive testing and clear documentation. 
+
+
+---
+
+## 3. FEATURES NOT TO BE TESTED 
+
+### 3.1 Database (DB) 
+The database features, including Firebase and its related tools, will not be explicitly tested. 
+
+#### Cloud Firestore
+| **Stored data** | **Network egress** | **Document writes**         | **Document reads**| **Document deletes** |
+|-----------------|----------------------------|------------------|------------------|------------------|
+| 1 GiB total          | 10 GiB/month              | 20K writes/day   |50K reads/day | 20K deletes/day
+
+<div align="center" ><i>Cloud Firestore usage limits for Spark Plan resource: https://firebase.google.com/pricing </i></div>
+
+
+
+#### Cloud Storage
+| **GB stored** | **GB downloaded** | **Upload operations**         | **Download operations**| **Multiple buckets per project** |
+|-----------------|----------------------------|------------------|------------------|------------------|
+| 5 GB          | 1 GB/day              | 20K/day   |50K/day | N/A
+
+<div align="center" ><i>Cloud Storage usage limits for Spark Plan resource: https://firebase.google.com/pricing  </i></div>
+
+
+
+#### Authentication
+| **Phone Auth - All regions** | **Other Authentication services** | **Monthly active users**         | **Monthly active users - SAML/OIDC**|
+|-----------------|----------------------------|------------------|------------------
+| N/A          | Yes              | 50k/month   |50/month 
+
+<div align="center" ><i>Authentication usage limits for Spark Plan resource: https://firebase.google.com/pricing  </i></div>
+
+
+### 3.2 Artificial Intelligence (AI) 
+The features related to image and story generation will not be explicitly tested.  
+
+
+| **Model Name** | **Model Version** | **Model Retirement Date**         | **Content Filter**| **Capacity** | **Rate Limit (tokens per minute)** |
+|-----------------|----------------------------|------------------|------------------|------------------|------------------|
+|      <b>gpt-4     | 0613              | Jun 6, 2025   |Default V2 | 1K TPM | 1000 (RPM) = 6
+|      <b>dall-e-3     | 3.0              | Jun 30, 2025   |Default | 1 CU | N/A
+
+<div align="center" ><i> Used models table during Image & Story generation  </i></div>
+
+<br>
+<br>
+
+<div align="center">
+
+| **Category** | **User prompts (Input)** | **Model completions (Output)**         |
+|-----------------|----------------------------|------------------|
+| Violence             | Medium              | Medium  |
+| Hate             | Medium              | Medium  |
+| Sexual             | Medium              | Medium  |
+| Self-harm             | Medium              | Medium  |
+
+</div>
+
+<div align="center" ><i> Default/V2 Content filter restrictions while generating image & story  </i></div>
+
+---
+
+## 4. ITEM PASS/FAIL CRITERIA 
+A test case is considered as passed if it performs its expected behavior (executes successfully), and it is considered as failed if the test case causes the application to throw an exception or causes it to crash completely. 
+
+### 4.1 Exit Criteria  
+To consider the testing phase as successful, the following conditions should be met:  
+
+- 100% of the test cases are executed 
+- 95% of the test cases passed 
+- All High and Medium Priority test cases passed 
+
+
+---
+
+## 5. REFERENCES  
+- <i>https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Requirements-Specification</i> 
+
+- <i>https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Software-Design-Description </i> 
+
+
+## 6. TEST DESIGN SPECIFICATIONS
+### 6.1 Graphical User Interface (GUI)
+#### 6.1.1 Sub features to be tested
+##### 6.1.1.1 Login Button (GUI.LG.BTN)
+User can log-in the user into the application. 
+##### 6.1.1.1 Login Button (GUI.LG.BTN)
+User can log-in the user into the application. 
+##### 6.1.1.2 Forgot Password Button (GUI.FP.BTN)
+User can reset his/her password  
+##### 6.1.1.3 Sign Up (GUI.SU)
+User can create a new account 
+##### 6.1.1.4 Like an Artwork (GUI.LAA)
+User can like an artwork post  
+##### 6.1.1.5 Share an Artwork (GUI.SAA)
+User can share the artwork with third party application  
+##### 6.1.1.6 Filter Post (GUI.FP)
+User can filter (sort) the posts 
+##### 6.1.1.7 Comment (GUI.CMT)
+Allows the users to post comment(s) on artworks.  
+##### 6.1.1.8 Visit Another User's Profile (GUI.UVP)
+The user visits by clicking on the profile picture in the Posts or visits by clicking on the results.  
+##### 6.1.1.9 Follow Another User (GUI.FAU)
+Allows the users to follow another user. 
+##### 6.1.1.10 Homepage Navigation (GUI.HPN)
+Allows the users to navigate between the pages. 
+##### 6.1.1.11 Complete Achievements (GUI.CMPA)
+User can complete designated achievements by fulfilling the specified conditions 
+##### 6.1.1.12 More Options (GUI.MOROPT)
+Allow the users to change the settings of the application.  
+##### 6.1.1.13 Search Users (GUI.SRCH.PG.01)
+User can search users to searchbar. 
+##### 6.1.1.14 Search Artworks (GUI.SRCH.PG.02)
+User can search artworks by inputting tagname 
+##### 6.1.1.15 Visit Another User’s Profile (GUI.SRCH.PG.03)
+User can view another user’s profile. 
+##### 6.1.1.16 Inspect Artwork (GUI.SRCH.PG.04)
+User views selected artwork in detail 
+##### 6.1.1.17 View Notifications and Visit Profiles (GUI.NOT.PG.01, GUI.NOT.PG.02) 
+Users can view notifications about who liked, commented, and users who followed, etc. Additionally, they can navigate to other user’s profiles  
+##### 6.1.1.18 View Challenges (GUI.CH.ACH.PG.01) 
+Users view challenges and see completed or not completed challenges. 
+##### 6.1.1.19 View Achievements (GUI.CH.ACH.PG.02) 
+Users view achievements and they can observe progress of those achievements. 
+##### 6.1.1.20 Change Profile Picture and Username (GUI.OP) 
+Allows the user to change his/her profile picture and/or username. 
+##### 6.1.1.21 See Followers’ List (GUI.FLL) 
+Allows the user to see his/her followers’ list. 
+##### 6.1.1.22 See Follows’ List (GUI.FOL) 
+Allows the user to see his/her follows’ list.  
+##### 6.1.1.23 Sign Out (GUI.SGNO) 
+Allows the user to sign out of his/her account.  
+##### 6.1.1.24 Update Challenges & Track Challange Progress (GUI.SGNO) 
+Allows the user to track his/her challenge progress and the periodically updated challenges.  
+##### 6.1.1.25 Change Password Button (GUI.CHNG.PWD.BTN) 
+User can change the account password 
+##### 6.1.1.26 Change Theme Button (GUI.CHNG.THM.BTN) 
+User can change the theme  
+##### 6.1.1.27 Search Artwork Button (GUI.SRCH.ART.BTN) 
+User can search an artwork, or a user account based on a query. 
+##### 6.1.1.28 Prompt Text Box (GUI.PRMT.TB) 
+User can enter prompt to specify the image content. If the prompt exceeds the allowed character range stops to show the rest of the prompt. 
+##### 6.1.1.29 Negative Prompt Text Box (GUI.NGT.PRMT.TB) 
+User can enter negative prompt on to indicate that the image doesn’t contains the given prompt properties. 
+##### 6.1.1.30 Preset Styles Buttons (GUI.PSTL.BTN) 
+User can choose any of the predefined style options. So that the image will be created based on that style 
+##### 6.1.1.31 Add Story Switch (GUI.STRY.SWT) 
+User can select switch to generate story which describes the generated image  
+##### 6.1.1.32 Generate Image Button (GUI.GEN.IMG.BTN) 
+User should click the button to create the image and if story switch is enabled creates a story of that image   
+##### 6.1.1.33 Image View (GUI.IMG.VW) 
+User must see an image related to the given prompt and other configuration options (negative prompt, style option) 
+
+##### 6.1.1.34 Download Image Button (GUI.DL.IMG.BTN) 
+User can download the image showed in Image View on their local storage  
+##### 6.1.1.35 Story Content Text View (GUI.STRY.CNT.TW) 
+User should observe the result of the image story text 
+##### 6.1.1.36 Share Radio Button (GUI.SHR.RB) 
+Set the image shows property as public so that anyone can see the generated artwork or set private so that only followers can see the artwork. 
+##### 6.1.1.37 Tag Display Text View (GUI.TAG.DSPLY.TW) 
+User can see the unique tag for that
+##### 6.1.1.38 Share Button (GUI.SHR.BTN) 
+User can share the artwork to the third-party applications. 
+##### 6.1.1.39 Send Button (GUI.SND.BTN) 
+User can save the generated artwork to her/his profile 
+
+
+
+---
+
+
 
 ### Test Cases 
 
