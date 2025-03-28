@@ -1,5 +1,20 @@
 Test Plan Document
 
+| Section | Subsection | Wiki Page Link |
+|---------|------------|----------------|
+| 1. Introduction | 1.1 Version Control | [[Version Control]] |
+| | 1.2 Overview | [[Overview]] |
+| | 1.3 Scope | [[Scope]] |
+| | 1.4 Terminology | [[Terminology]] |
+| 2. Features to Be Tested | 2.1 Graphical User Interface (GUI) | [[GUI Testing]] |
+| 3. Features Not to Be Tested | 3.1 Database (DB) | [[Database Exclusions]] |
+| | 3.2 Artificial Intelligence (AI) | [[AI Exclusions]] |
+| 4. Item Pass/Fail Criteria | 4.1 Exit Criteria | [[Exit Criteria]] |
+| 5. References | - | [[References]] |
+| 6. Test Design Specifications | 6.1 Graphical User Interface (GUI) | [[GUI Test Specifications]] |
+| 7. Detailed Test Cases | 7.1 GUI | [[Detailed GUI Test Cases]] |
+
+
 ### Test Cases 
 
 <div align="center">
@@ -1394,5 +1409,116 @@ Test Plan Document
 | **Setup** | Set current prompt length as 0 characters and max prompt length as 300 in promptCounter Label |
 | **Procedure** | [A01] Go to generate artwork page.<br>[A02] Enter a valid prompt.<br>[V01] Observe that the given prompt is shows in the textbox panel |
 | **Cleanup** | - |
+
+</div>
+
+
+# BURADA 74 DEN İTİBAREN SİLİN BURAYI
+
+### GUI.STRY.CNT.TW.02
+
+<div align="center">
+
+| Field | Details |
+| --- | --- |
+| TC_ID | GUI.STRY.CNT.TW.02 |
+| Purpose | Don't shows the generated image story |
+| Requirements | R29 |
+| Priority | High |
+| Estimated Time Needed | 5 seconds |
+| Dependency | The users must be successfully logged in to their accounts. Test cases GUI.GEN.IMG.BTN, GUI.STRY.SWT.02 must be passed |
+| Setup | Upload the DALLE api result to the application |
+| Procedure | [A01] Go to story result page. [V01] Observe that there won't be a story about the image. |
+| Cleanup | - |
+
+</div>
+
+### GUI.SHR.RB.01
+
+<div align="center">
+
+| Field | Details |
+| --- | --- |
+| TC_ID | GUI.SHR.RB.01 |
+| Purpose | Shows the artwork to all users |
+| Requirements | R28, R29 |
+| Priority | Medium |
+| Estimated Time Needed | 10 seconds |
+| Dependency | The users must be successfully logged in to their accounts. Test cases GUI.GEN.IMG.BTN must be passed |
+| Setup | Wait to upload the DALLE api result to the application. Wait to upload the GPT api result to the application |
+| Procedure | [A01] Go to story result page. [A02] Click the public radio button. [V01] Observe that the radio button color is set by seeing change of the color and the shape. |
+| Cleanup | - |
+
+</div>
+
+### GUI.SHR.RB.02
+
+<div align="center">
+
+| Field | Details |
+| --- | --- |
+| TC_ID | GUI.SHR.RB.02 |
+| Purpose | Shows the artwork to followers |
+| Requirements | R28, R29 |
+| Priority | Medium |
+| Estimated Time Needed | 10 seconds |
+| Dependency | The users must be successfully logged in to their accounts. Test cases GUI.GEN.IMG.BTN must be passed |
+| Setup | Wait to upload the DALLE api result to the application. Wait to upload the GPT api result to the application |
+| Procedure | [A01] Go to story result page. [A02] Click the private radio button. [V01] Observe that the radio button color is set by seeing change of the color and the shape. |
+| Cleanup | - |
+
+</div>
+
+### GUI.TAG.DSPLY.TW
+
+<div align="center">
+
+| Field | Details |
+| --- | --- |
+| TC_ID | GUI.TAG.DSPLY.TW |
+| Purpose | Shows the artwork tag |
+| Requirements | R28, R29 |
+| Priority | Low |
+| Estimated Time Needed | 2 seconds |
+| Dependency | The users must be successfully logged in to their accounts. Test cases GUI.GEN.IMG.BTN must be passed |
+| Setup | Wait to open the story generation result page load |
+| Procedure | [A01] Go to story result page. [V01] Observe that the tag is seen inside the text view. |
+| Cleanup | - |
+
+</div>
+
+### GUI.SHR.BTN
+
+<div align="center">
+
+| Field | Details |
+| --- | --- |
+| TC_ID | GUI.SHR.BTN |
+| Purpose | Shares the artwork with third-party apps |
+| Requirements | R28, R29 |
+| Priority | Low |
+| Estimated Time Needed | 20 seconds |
+| Dependency | The users must be successfully logged in to their accounts. Test case GUI.GEN.IMG.BTN, GUI.STRY.CNT.TW.01 must be passed |
+| Setup | Wait to open the story generation result page load |
+| Procedure | [A01] Go to story result page. [A02] Click the shareButton. [A03] Choose any third-party app. [V01] Observe that the artwork will be send to the selected app. |
+| Cleanup | - |
+
+</div>
+
+### GUI.SND.BTN
+
+<div align="center">
+
+| Field | Details |
+| --- | --- |
+| TC_ID | GUI.SND.BTN |
+| Purpose | Saves the artwork her/his profile along with the firebase |
+| Requirements | R28, R29, R31 |
+| Priority | High |
+| Estimated Time Needed | 30 seconds |
+| Dependency | The users must be successfully logged in to their accounts. Test case GUI.GEN.IMG.BTN must be passed |
+| Setup | Wait to open the story generation result page load |
+| Procedure | [A01] Go to story result page. [A02] Click the sendButton. [V01] Observe that the artwork will be saved both to the profile page and the firebase. |
+| Cleanup | - |
 
 </div>
