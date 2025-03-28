@@ -16,7 +16,7 @@
 4. [ITEM PASS/FAIL CRITERIA](#4-item-passfail-criteria)  
    4.1 [Exit Criteria](#41-exit-criteria)  
 
-5. [REFERENCES](#references)  
+5. [REFERENCES](#5-references)  
 
 6. [TEST DESIGN SPECIFICATIONS](#6-test-design-specifications)  
    6.1 [Graphical User Interface (GUI)](#61-graphical-user-interface-gui-1)  
@@ -37,7 +37,7 @@
 ### 1.2 Overview
 This document will be used to test the core functionalities of the application, mainly artificial intelligence (AI), database (DB), and graphical user interface (GUI) related functionalities. 
 
-### 1.3 Overview
+### 1.3 Scope
 This document consists of terminology, features to be tested, features not to be tested, item pass / fail criteria, and detailed test case descriptions in various formats. 
 
 ### 1.4 Terminology
@@ -238,7 +238,8 @@ User can save the generated artwork to her/his profile
 
 
 
-### Test Cases 
+# 6. TEST DESIGN SPECIFICATIONS
+## 6.1 Graphical User Interface (GUI)
 
 <div align="center">
 
@@ -339,7 +340,9 @@ User can save the generated artwork to her/his profile
 
 
 
-# Detailed Test Cases
+# 7. Detailed Test Cases
+
+## 7.1 GUI
 
 ### GUI.LG.01
 <div align="center">
