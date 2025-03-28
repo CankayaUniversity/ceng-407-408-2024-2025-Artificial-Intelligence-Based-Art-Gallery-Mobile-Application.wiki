@@ -1637,7 +1637,7 @@ User can save the generated artwork to her/his profile
 | **Dependency**         | The users must be successfully logged in to their accounts. <br> Test case GUI.GEN.IMG.BTN must be passed with a meaningful image prompt. |
 | **Setup**              | Collect the image prompt, negative prompt, style choice, and switch status                |
 | **Procedure**          |  [A01] Go to story result page. <br>  [V01] Observe that after the loading bar, in the result creation page, the generated image is shown. |
-| **Cleanup**            | None                                                                                      |
+| **Cleanup**            | -                                                                                      |
 
 
 
@@ -1653,7 +1653,7 @@ User can save the generated artwork to her/his profile
 | **Dependency**         | The users must be successfully logged in to their accounts. <br> Test case GUI.GEN.IMG.BTN must be passed with a meaningless image prompt. |
 | **Setup**              | Collect the image prompt, negative prompt, style choice, and switch status                |
 | **Procedure**          |  [A01] Go to story result page. <br>  [V01] Observe that after the loading bar, in the result creation page, an error image is shown. |
-| **Cleanup**            | None                                                                                      |
+| **Cleanup**            | -                                                                                      |
 
 
 
@@ -1669,7 +1669,7 @@ User can save the generated artwork to her/his profile
 | **Dependency**         | The users must be successfully logged in to their accounts. <br> Test case GUI.GEN.IMG.BTN must be passed. |
 | **Setup**              | Upload the DALLE API result to the application                                            |
 | **Procedure**          |  [A01] Go to story result page. <br>  [A02] Click the download button. <br>  [V01] Observe that there will be a notification message indicating that the image was downloaded. |
-| **Cleanup**            | None                                                                                      |
+| **Cleanup**            | -                                                                                      |
 
 
 
@@ -1685,7 +1685,7 @@ User can save the generated artwork to her/his profile
 | **Dependency**         | The users must be successfully logged in to their accounts. <br> Test cases GUI.GEN.IMG.BTN and GUI.STRY.SWT.01 must be passed. |
 | **Setup**              | Upload the DALLE API result to the application                                            |
 | **Procedure**          | [A01] Go to story result page. <br> [V01] Observe that there will be a story about the image. |
-| **Cleanup**            | None                                                                                      |
+| **Cleanup**            | -                                                                                      |
 
 
 # BURADA 74 DEN İTİBAREN SİLİN BURAYI
