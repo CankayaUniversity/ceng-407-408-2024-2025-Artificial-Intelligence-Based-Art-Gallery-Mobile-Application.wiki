@@ -479,7 +479,7 @@ Actors: User, System
 
 Overview: The user creates an artwork with specified features using prompts and Artificial intelligence.
 
-References: R21, R28, R29, R30, R31
+References: R28, R29, R30, R31
 
 Related Use Cases: Check Add Story Option, Select Preset Style, Enter Prompt, Generate Artwork, Select Visibility Status, Share Artwork, Download Artwork, Add Tags
 
