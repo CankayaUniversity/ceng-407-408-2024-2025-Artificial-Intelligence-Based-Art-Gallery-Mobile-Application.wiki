@@ -202,7 +202,7 @@ Allows the user to see his/her followers’ list.
 Allows the user to see his/her follows’ list.  
 ##### 6.1.1.23 Sign Out (GUI.SGNO) 
 Allows the user to sign out of his/her account.  
-##### 6.1.1.24 Update Challenges & Track Challange Progress (GUI.SGNO) 
+##### 6.1.1.24 Update Challenges & Track Challange Progress (GUI.CHAL) 
 Allows the user to track his/her challenge progress and the periodically updated challenges.  
 ##### 6.1.1.25 Change Password Button (GUI.CHNG.PWD.BTN) 
 User can change the account password 
@@ -235,7 +235,7 @@ User can see the unique tag for that
 User can share the artwork to the third-party applications. 
 ##### 6.1.1.39 Send Button (GUI.SND.BTN) 
 User can save the generated artwork to her/his profile 
-##### 6.1.1.40. Image Generation Mode (GUI.IMG.GEN.SWT) 
+##### 6.1.1.40 Image Generation Mode (GUI.IMG.GEN.SWT) 
 User can select the Image Generation Mode switch to generate an image from a story generated according to his/her prompt. 
 
 
