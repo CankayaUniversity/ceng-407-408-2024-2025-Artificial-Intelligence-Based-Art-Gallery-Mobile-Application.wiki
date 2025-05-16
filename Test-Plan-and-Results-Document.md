@@ -24,11 +24,11 @@
 7. [Detailed Test Cases](#7-detailed-test-cases)  
    7.1 [GUI](#71-gui) 
 
-8. [TEST RESULTS](#7-detailed-test-cases)  
-   8.1 [Test Results Table](#71-gui)  
-   8.2 [Exit Criteria](#71-gui)  
-   8.3 [Known Problems](#71-gui)  
-   8.4 [Conclusion](#71-gui)
+8. [TEST RESULTS](#8-test-results)  
+   8.1 [Test Results Table](#81-test-results-table)  
+   8.2 [Exit Criteria](#82-exit-criteria)  
+   8.3 [Known Problems](#83-known-problems)  
+   8.4 [Conclusion](#84-conclusion)
  
 ---
 
