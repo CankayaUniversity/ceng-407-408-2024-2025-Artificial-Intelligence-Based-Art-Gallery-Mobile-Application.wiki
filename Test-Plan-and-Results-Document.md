@@ -2031,11 +2031,10 @@ The user must enter an image prompt  |
 
 </div>
 
-**8\. TEST RESULTS**
+# 8\. TEST RESULTS
 
-**8.1. Test Results Table**
+## 8.1. Test Results Table
 
-&nbsp;
 
 | **TC ID** | **Date Run** | **Priority** | **Run By** | **Results** | **Explanation** |
 | --- | --- | --- | --- | --- | --- |
@@ -2118,15 +2117,12 @@ The user must enter an image prompt  |
 | **L** | &nbsp;16 | &nbsp;16 | 16  |
 | **Total** | &nbsp;**66** | &nbsp;**66** | **64** |
 
-&nbsp;
 
-&nbsp;
 
 We have successfully executed a total of 66 test cases out of which 64 have passed. Additionally, all high priority test cases as well as 22 medium priority test cases were passed successfully. Given these results, we are pleased to confirm that the exit criteria have been fully met.
 
-**8.2. Exit Criteria**
+## 8.2. Exit Criteria
 
-&nbsp;
 
 | **Exit Criteria** | **Status** |
 | --- | --- |
@@ -2142,18 +2138,14 @@ We have successfully executed a total of 66 test cases out of which 64 have pass
 | **Specific Functionality:** | &nbsp; |
 | **\- All essential functionalities pass testing.** | Met |
 
-&nbsp;
 
-&nbsp;
 
-**8.3. Known Problems**
+## 8.3. Known Problems
 
 When the internet connection is interrupted, some of the functionalities within the application should have popped up error messages, but as in the last form of the  application, it just fails to perform the respective operations (i.e. like only changes the heart icon color but no notification will be sent or the post will not be liked).
 
-&nbsp;
 
-&nbsp;
 
-**8.4. Conclusion**
+## 8.4. Conclusion
 
 Our application has met our pre-determined use case success rate criteria after our detailed testing phase. Some minor problems still exist in the application, and they are listed in the “Known Problems” section of this document or trying to be fixed before the presentation date.
