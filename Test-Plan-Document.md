@@ -1988,3 +1988,130 @@ The user must enter an image prompt  |
 | **Cleanup** | - |
 
 </div>
+
+**8\. TEST RESULTS**
+
+**8.1. Test Results Table**
+
+&nbsp;
+
+| **TC ID** | **Date Run** | **Priority** | **Run By** | **Results** | **Explanation** |
+| --- | --- | --- | --- | --- | --- |
+| **GUI.LG.01** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS | The previously registered user can successfully login to the application. |
+| **GUI.LG.02** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS | The previously registered user is presented by the “Authentication Failed” message as he/she provided invalid password. |
+| **GUI.LG.03** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS | The previously registered user is presented by the “Authentication Failed” message as he/she provided an invalid email address. |
+| **GUI.LG.04** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS | The unregistered user is presented by the “Authentication Failed” message as he/she is not a registered user of the application. |
+| **GUI.FP.01** | 14.05.2025 | M   | Emre Şahin Demirbaş | PASS | The user is presented by the Google Firebase’s “the email is in use” error and is prevented to create another account with an already signed up email address. |
+| **GUI.FP.02** | 14.05.2025 | M   | Emre Şahin Demirbaş | PASS | The user can successfully create a new account with an email address, which is not already signed up to the application. |
+| **GUI.SU.01** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS | The application does not let the user sign up with a weak password, invokes the “weakPasswordException” Toast message of the Google Firebase. |
+| **GUI.SU.02** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application does not let the user sign up with an invalid email address (i.e. the address does not contain the @ symbol), invokes the “invalidCredentialsException” Toast message of the Google Firebase. |
+| **GUI.SU.03** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application does not let the user sign up with an invalid username (which includes capital letters) and invokes the hard-coded “Username must not contain uppercase letters” Toast message. |
+| **GUI.SU.04** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application does not let the user sign up with an existing username and invokes the hard-coded “This username is already taken. Please choose another one.” Toast message. |
+| **GUI.SU.05** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application does not let the user sign up with an already existing email address invokes the “userCollisionException” Toast message of the Google Firebase. |
+| **GUI.SU.06** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user successfully create a new account. |
+| **GUI.SU.07** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application does not let the user sign up if the two password fields do not match and invokes the hard-coded “Password fields do not match.” Toast message. |
+| **GUI.LAA.01** | 14.05.2025 | L   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user click on the like button, the heart icon changes its color to black and the system displays “Post liked!” Toast message. |
+| **GUI.LAA.02** | 14.05.2025 | L   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user click on the already clicked like button, the heart icon changes its color to white again and the system displays “Post unliked!” Toast message. |
+| **GUI.SAA.01** | 14.05.2025 | L   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application successfully lets the user share a desired user’s artwork on a third-party application. |
+| **GUI.SAA.02** | 14.05.2025 | L   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application successfully informs the user whether the sharing on a third-party application is successful or not. |
+| **GUI.FP.01** <br><br>&nbsp; | 14.05.2025 | L   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application, by default, will display the artworks on the search page according to most likes and by newest on the homepage regardless of an input from the user to pick a filter option. |
+| **GUI.FP.02** <br><br>&nbsp; | 14.05.2025 | L   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application will let the user observe the artworks according to their filtering choice. |
+| **GUI.CMT.01** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user post a comment on the related artwork and displays it on the comments section of that artwork. |
+| **GUI.CMT.02** | 14.05.2025 | M   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application does not let the user to make an empty comment and invokes the hard-coded “Comment cannot be empty!” Toast message. |
+| **GUI.CMT.03** | 14.05.2025 | M   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application successfully resets the unsent comments written in the comment box. |
+| **GUI.CMT.04** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application limits the user’s number of character entry to 2000 characters to prevent possible errors. |
+| **GUI.UVP.01** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user visit the desired user’s profile upon clicking on the profile picture below the post. |
+| **GUI.UVP.02** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user visit the desired user’s profile upon clicking on the name of a related user upon searching from the search page’s search bar. |
+| **GUI.FAU.01** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user follow another user upon clicking on the “Follow” button. |
+| **GUI.FAU.02** | 14.05.2025 | M   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application successfully lets the user follow or unfollow the related user upon odd and even number of clicks respectively. |
+| **GUI.HPN.01** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The application lets the user successfully navigate between pages by clicking on the icons at the top and bottom navigation bars. |
+| **GUI.HPN.02** | 14.05.2025 | H   | Emre Şahin Demirbaş | PASS | The application successfully refreshes its content upon page reopening. |
+| **GUI.CMPA** <br><br>&nbsp; | 12.05.2025 | H   | Mehmet Emre Kılınç | PASS | Achievement progress is visible on the page and marked as completed when completed. |
+| **GUI.MOROPT.01** <br><br>&nbsp; | 12.05.2025 | H   | Mehmet Emre Kılınç | PASS | Settings changes were applied to the application and when signed out it directed to the Login page. |
+| **GUI.SRCH.PG.01** | 12.05.2025 | H   | Mehmet Emre Kılınç | PASS | The user with the searched username and their posts are visible. |
+| **GUI.SRCH.PG.03** | 12.05.2025 | M   | Mehmet Emre Kılınç | PASS | The profile of the clicked user has been opened. |
+| **GUI.SRCH.PG.04** | 12.05.2025 | M   | Mehmet Emre Kılınç | PASS | A detailed view of the clicked artwork appears. |
+| **GUI.NOT.PG.01** | 12.05.2025 | M   | Mehmet Emre Kılınç | PASS | Incoming notifications appeared on the page. |
+| **GUI.NOT.PG.02** | 12.05.2025 | L   | Mehmet Emre Kılınç | PASS | The profile of the clicked user has been opened. |
+| **GUI.CH.ACH.PG.01** | 12.05.2025 | H   | Mehmet Emre Kılınç | PASS | Challenges and completed challenges appeared. |
+| **GUI.CH.ACH.PG.02** | 12.05.2025 | H   | Mehmet Emre Kılınç | PASS | The Achievements page was opened, and the achievements appeared. |
+| **GUI.OP.01** | 12.05.2025 | M   | Mehmet Emre Kılınç | PASS | Our own artworks were displayed on our profile. |
+| **GUI.OP.02** | 12.05.2025 | M   | Mehmet Emre Kılınç | PASS | Our profile photo has changed. |
+| **GUI.OP.04** | 12.05.2025 | M   | Mehmet Emre Kılınç | PASS | The user's username has changed. |
+| **GUI.FLL** | 14.05.2025 | M   | Tunahan Gültekin | FAIL | The user can only see the followers count from his/her profile, but not the followers list. |
+| **GUI.FOL** | 14.05.2025 | M   | Tunahan Gültekin | FAIL | The user can only see the follows count from his/her profile, but not the follows list. |
+| **GUI.SGNO** | 14.05.2025 | M   | Tunahan Gültekin | PASS | User can sign out. |
+| **GUI.CHNG.PWD.BTN.01** | 14.05.2025 | M   | Tunahan Gültekin | PASS | User can enter a not valid prompt which contains at least 6 characters |
+| **GUI.CHNG.PWD.BTN.02** | 14.05.2025 | M   | Tunahan Gültekin | PASS | User can enter a valid prompt which does not contain at least 6 characters |
+| **GUI.CHNG.THM.BTN** | 14.05.2025 | L   | Tunahan Gültekin | PASS | User can change theme. |
+| **GUI.SRCH.ART.BTN** | 14.05.2025 | H   | Tunahan Gültekin | PASS | User can search artwork or user. |
+| **GUI.PRMT.TB.01** | 14.05.2025 | M   | Tunahan Gültekin | PASS | User can enter image prompt less or equal to 300 characters |
+| **GUI.PRMT.TB.02** | 14.05.2025 | M   | Tunahan Gültekin | PASS | User can enter an image prompt greater than 300 characters doesn’t contains the given prompt properties. |
+| **GUI.PRMT.TB.03** | 14.05.2025 | M   | Tunahan Gültekin | PASS | User can’t enter any prompt. |
+| **GUI.NGT.PRMT.TB.03** | 14.05.2025 | M   | Tunahan Gültekin | PASS | Do not enter any prompt |
+| **GUI.STRY.SWT.01** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | The user enables add story switch button to add story to the generated image |
+| **GUI.STRY.SWT.02** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | The user disables add story switch button to not add story to the generated image |
+| **GUI.GEN.IMG.BTN** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | Click generate button to create an image and optional a story based on story switch status |
+| **GUI.IMG.VW.01** | 15.05.2025 | M   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application shows the generated image picture |
+| **GUI.IMG.VW.02** | 15.05.2025 | M   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application doesn’t show the generated image picture |
+| **GUI.DL.IMG.BTN** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | User downloads the image showed on Image View |
+| **GUI.STRY.CNT.TW.01** | 15.05.2025 | H   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application shows the generated image story |
+| **GUI.STRY.CNT.TW.02** | 15.05.2025 | H   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application doesn’t show the generated image story |
+| **GUI.SHR.RB.01** | 15.05.2025 | M   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application shows the artwork to all users |
+| **GUI.SHR.RB.02** | 15.05.2025 | M   | Mertcan ZAFER | PASS <br><br>&nbsp;<br><br>&nbsp; | The application shows the artwork to only followers |
+| **GUI.TAG.DSPLY.TW** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application shows the artwork unique tag generated by the system. |
+| **GUI.TAG.DSPLY.TW** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application lets the user successfully create a new account. |
+| **GUI.SHR.BTN** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp;<br><br>&nbsp; | The application shares the artwork generated |
+| **GUI.SND.BTN** | 15.05.2025 | L   | Mertcan ZAFER | PASS <br><br>&nbsp; | The application saves the artwork both to his/her profile page and the firebase. |
+| **GUI.IMG.GEN.SWT.01** | 15.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The color of the switch changes. |
+| **GUI.IMG.GEN.SWT.02** | 15.05.2025 | H   | Emre Şahin Demirbaş | PASS <br><br>&nbsp; | The switch color changes to gray. |
+| **GUI.GEN.IMG.BTN** | 15.05.2025 | H   | Mehmet Emre Kılınç | PASS <br><br>&nbsp; | Page navigates to the results page |
+
+&nbsp;
+
+| **Priority** | **Number of TCs** | **Executed** | **Passed** |
+| --- | --- | --- | --- |
+| **H** | &nbsp;26 | 26  | 26  |
+| **M** | &nbsp;24 | &nbsp;24 | 22  |
+| **L** | &nbsp;16 | &nbsp;16 | 16  |
+| **Total** | &nbsp;**66** | &nbsp;**66** | **64** |
+
+&nbsp;
+
+&nbsp;
+
+We have successfully executed a total of 66 test cases out of which 64 have passed. Additionally, all high priority test cases as well as 22 medium priority test cases were passed successfully. Given these results, we are pleased to confirm that the exit criteria have been fully met.
+
+**8.2. Exit Criteria**
+
+&nbsp;
+
+| **Exit Criteria** | **Status** |
+| --- | --- |
+| **Test Coverage:** | &nbsp; |
+| **\- All test cases executed** | Met |
+| **\- 90% or more test cases passed** | Met |
+| **\- All High Priority test cases passed** | Met |
+| **Critical Functionality:** | &nbsp; |
+| **\- No outstanding high priority or severe bugs** | Met |
+| **\- Essential functionalities pass without critical issues** | Met |
+| **Stability and Performance:** | &nbsp; |
+| **\- Essential functionalities perform within acceptable parameters** | Met |
+| **Specific Functionality:** | &nbsp; |
+| **\- All essential functionalities pass testing.** | Met |
+
+&nbsp;
+
+&nbsp;
+
+**8.3. Known Problems**
+
+When the internet connection is interrupted, some of the functionalities within the application should have popped up error messages, but as in the last form of the  application, it just fails to perform the respective operations (i.e. like only changes the heart icon color but no notification will be sent or the post will not be liked).
+
+&nbsp;
+
+&nbsp;
+
+**8.4. Conclusion**
+
+Our application has met our pre-determined use case success rate criteria after our detailed testing phase. Some minor problems still exist in the application, and they are listed in the “Known Problems” section of this document or trying to be fixed before the presentation date.
