@@ -1,1 +1,1 @@
-[Project Website](https://mindsart2.wixsite.com/my-site-6)
+[Project Website](https://mindsart21.wixsite.com/mindsart)
