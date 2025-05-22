@@ -72,7 +72,7 @@ In this part of our literature review, we have mentioned the applications that w
 ## <a name="_heading=h.qrbtml2d42y1"></a>3.1 Reviewed Mobile Applications
 
 
-![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig2_appName_Features.png) 
+![alt](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/fig2_appName_Features.png) 
 
 
 <p align="center"><em>* These applications have limited social media features, namely observing and liking the other users’ created images.</em></p>
@@ -93,7 +93,7 @@ In the second part of our applications analysis, we have examined many of the ex
 </p>
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig3_table_reviewedApp.png" alt="Figure 3 - List of Reviewed Web Applications">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/fig3_table_reviewedApp.png">
 </p>
 
 
@@ -102,7 +102,7 @@ In the second part of our applications analysis, we have examined many of the ex
 
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig4_app_comparision.png" alt="Figure 4 - Web based Text-to-Image Applications Comparison Table">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/fig4_app_comparision.png">
 </p>
 
 <p align="center"><em>Figure 4 - Web based Text-to-Image Applications Comparison Table</em></p>
@@ -117,7 +117,7 @@ In the second part of our applications analysis, we have examined many of the ex
 ## <a name="_heading=h.17dp8vu"></a>3.3 Reviewed Models
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig5_model_comparision.png" alt="Figure 5 - Text-to-Image Models Comparison Table">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/fig5_model_comparision.png" alt="Figure 5 - Text-to-Image Models Comparison Table">
 </p>
 
 <p align="center"><em>* Stable Diffusion 1.5 requires 4-6 GB, 2.1 requires 4-6 GB, XL requires 8 GB, and XL Turbo requires 8 GBs of VRAM.</em></p>
@@ -158,7 +158,7 @@ In the below section, in order to get a general idea to see how each model produ
 
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig6_genereted_img_prompt1.png" alt="Figure 6 - Generated Images by Stable Diffusion, DALL-E 3, and Midjourney models">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/fig6_genereted_img_prompt1.png" alt="Figure 6 - Generated Images by Stable Diffusion, DALL-E 3, and Midjourney models">
 </p>
 
 <p align="center"><em>Figure 6 - Generated Images by Stable Diffusion, DALL-E 3, and Midjourney models [12]</em></p>
@@ -169,7 +169,7 @@ In the below section, in order to get a general idea to see how each model produ
 
 
 <p align="center">
-  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/branch-1/images/fig7_genereted_img_prompt2.png" alt="Figure 7 - Generated Images by various mobile applications’ models">
+  <img src="https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/images/fig7_genereted_img_prompt2.png" alt="Figure 7 - Generated Images by various mobile applications’ models">
 </p>
 
 <p align="center"><em>Figure 7 - Generated Images by various mobile applications’ models</em></p>
