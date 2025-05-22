@@ -33,5 +33,6 @@ did they produce their artworks in detail. Thanks to the applications user-frien
 - [Project Report 407](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/ProjectReport.pdf)
 - [Project Report 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/ProjectReport408.pdf)
 - [Project Presentation 407](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/ProjectPresentation.pptx)
+- [Project Presentation 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/Presentation_Ceng408.pdf)
 - [Test Plan and Results Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/wiki/Test-Plan-and-Results-Document)
 - [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Artificial-Intelligence-Based-Art-Gallery-Mobile-Application/blob/main/documents/ProjectPoster.pdf)
